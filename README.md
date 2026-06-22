@@ -97,54 +97,54 @@ All versions pinned in `requirements.txt`.
 ### Home Dashboard
 Overview page showing platform KPIs, navigation, and architecture flow.
 
-![Home Dashboard](screenshots/home_dashboard.jpg)
+![Home Dashboard](screenshots/home_dashboard.png)
 
 ---
 
 ### EDA & Insights
 Customer distribution, churn by state, feature relationships, and tabular exploration.
 
-![EDA Insights 1](screenshots/eda_insights_1.jpg)
-![EDA Insights 2](screenshots/eda_insights_2.jpg)
+![EDA Insights 1](screenshots/eda_insights_1.png)
+![EDA Insights 2](screenshots/eda_insights_2.png)
 
 ---
 
 ### Churn Prediction
 High-risk customer identification and single-customer churn risk simulation.
 
-![Churn Prediction 1](screenshots/churn_pred_1.jpg)
-![Churn Prediction 2](screenshots/churn_pred_2.jpg)
+![Churn Prediction 1](screenshots/churn_pred_1.png)
+![Churn Prediction 2](screenshots/churn_pred_2.png)
 
 ---
 
 ### LTV Prediction
 Top customers by predicted LTV and interactive revenue forecasting for a new customer.
 
-![LTV Prediction 1](screenshots/ltv_pred_1.jpg)
-![LTV Prediction 2](screenshots/ltv_pred_2.jpg)
+![LTV Prediction 1](screenshots/ltv_pred_1.png)
+![LTV Prediction 2](screenshots/ltv_pred_2.png)
 
 ---
 
 ### Deep Learning Insights
 Next-category prediction using the PyTorch MLP model.
 
-![Deep Learning Insights](screenshots/dl_insights.jpg)
+![Deep Learning Insights](screenshots/dl_insights.png)
 
 ---
 
 ### AI Chatbot
 Groq-powered conversational BI assistant with suggested prompts and chat history.
 
-![AI Chatbot 1](screenshots/chatbot_1.jpg)
-![AI Chatbot 2](screenshots/chatbot_2.jpg)
+![AI Chatbot 1](screenshots/chatbot_1.png)
+![AI Chatbot 2](screenshots/chatbot_2.png)
 
 ---
 
 ### Reviews & Sentiment
 Sentiment dashboard, review explorer, and review-level theme inspection.
 
-![Reviews and Sentiment 1](screenshots/review_1.jpg)
-![Reviews and Sentiment 2](screenshots/review_2.jpg)
+![Reviews and Sentiment 1](screenshots/review_1.png)
+![Reviews and Sentiment 2](screenshots/review_2.png)
 
 ---
 
