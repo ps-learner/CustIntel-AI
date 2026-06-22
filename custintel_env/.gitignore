@@ -1,0 +1,26 @@
+# Virtual environments
+custintel_env/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Large blocked files
+models/churn_model.pkl
+models/ltv_model.pkl
+data/custintel (2).db

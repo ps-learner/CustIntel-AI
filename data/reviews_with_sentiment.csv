@@ -1,0 +1,591 @@
+review_id,order_id,review_score,review_comment_title,review_comment_message,review_creation_date,review_answer_timestamp,sentiment_label,key_theme
+26253c502429b573941a028ba6191aa9,8cb4c3b93d004ba346c01cbbc9cf5c73,5,RECOMENDADO,Recebi bem antes do prazo,2018-07-28 00:00:00,2018-07-30 11:34:04,Positive,Entrega
+0b77e1e57a585a84c59559909e975a3e,8ddb4b28bb9d86ac2bfcc17f93c1161e,4,,"entrega no prazo, sem problema e boa compra.",2017-06-22 00:00:00,2017-06-23 14:09:12,Positive,Entrega
+eb92217f1deeac1575ef1e82ccaeb722,80620a1042ece99f97f3b32f50d91c79,4,,Ótimo produto,2017-11-04 00:00:00,2017-11-06 23:04:19,Positive,Produto
+de4edb08985f69905ca45ff69651ebc1,08bdb086a562d4a730e238d0ba09be26,1,,Produto falso vocês são enganadores mentiros,2018-02-27 00:00:00,2018-02-28 21:06:28,Negative,Produto
+51c9b18a63c2cc6db685a392d32dd1ac,8e3dac8843f85625f54bef3730b457ce,5,,Relógio muito bom. Possui vários modelos com bom acabamento e estilos. ,2017-07-11 00:00:00,2017-07-12 01:12:54,Positive,Produto
+9be44128eec1df8e9a74a8283eb749d2,cdc82761e2ff29724926335586ac1f8c,4,,"Muito Bom atendimento, e cumprimento do prazo",2017-03-12 00:00:00,2017-03-14 13:31:26,Positive,Atendimento
+e5e2ba8bdc86cd32e7baf0bf9db238a9,47689e1278494cce8946914ea3a7ccab,3,,"O produto veio empedrado e não tem consistência, coloração ao misturar com água.",2018-02-15 00:00:00,2018-02-16 12:48:13,Neutral,Produto
+d6ddc72206c67e812f08c35141025c79,5d27ea6de8d9187a253180f20045dd3c,5,,Adorei o Relógio muito bacana. Recomendo ,2017-10-04 00:00:00,2017-10-05 03:35:20,Positive,Produto
+452cfaa876b9d0d505ae6ba3f0a217b1,1f33cd6b71508145011dd5552fc289d4,1,,TERRIVEL ESTE PROBLEMA DA ENTREGA,2018-04-20 00:00:00,2018-04-20 17:23:16,Negative,Entrega
+c9b75b50eaad93310a5ee6f923832bd1,03b70c61372aebf257ccfacc6ca0aa58,5,super recomendo,entrega rapida e direito,2018-05-16 00:00:00,2018-05-21 12:28:24,Positive,Entrega
+932335bc69d4bc3119dddee65fa9039a,c51603ecc4ee580792fb5970c88b2421,4,,"Produto excelente, o único problema foi com o correio, pois atrasaram mais de uma semana a entrega",2018-02-25 00:00:00,2018-02-27 10:17:30,Positive,Entrega
+89e100ba17c3f87c7476bebef74ddd7e,65f881933f86384f769adf62da94be22,4,,"Demorou um pouco pra chegar, mas veio dentro do prazo",2018-03-01 00:00:00,2018-03-07 18:11:40,Positive,Entrega
+d74687fe595f51e18a5b98b6c6c45df1,3891bbda14004bcbb610fdcb3720986d,3,,"COMPREI 02 JOGOS DE LENCOIS DE CETIM E UMA COLCHA, MAS ATÉ AGORA SÓ RECEBI O JOGO DE LENCOL COR COBRE. O QUE HOUVE????",2017-12-20 00:00:00,2017-12-23 02:17:03,Neutral,Entrega
+dc8bc6bf3ebc4653256c65f130a6d612,7ecb4d4ceeb5476acf1552bc276b37c5,4,,Gostei muito do produto. ,2017-07-05 00:00:00,2017-07-05 23:10:47,Positive,Produto
+9e74017e094cb80abad0818e2d1ec046,0cdc9c620e68547b5d7b5b5d974b675b,5,Super recomendo,"Chegou certinho e bem embalado, e teve um bom preço, compraria novamente na loja. ",2018-06-30 00:00:00,2018-07-05 03:40:29,Positive,Produto
+705a9acd751358b0fc6b1936cccca780,60022778f5467e9ba090ac42f6739e90,5,,Entrega antes do prazo indicado ,2018-02-27 00:00:00,2018-02-28 00:36:18,Positive,Entrega
+a44fa7793894895bae10440ac5537c48,d5d3ec988fdf9d0896092f00c1c54fa0,5,Excelente ,Muito bom entregou antes do prazo,2018-05-19 00:00:00,2018-05-20 21:30:53,Positive,Entrega
+64180c2c7916ed488bcb592f0f4b4921,7144ca093cbdecfdfc3e76d49da6ffb9,2,Sem recomendação,Está faltando receber um produto: Pulseira Masculina de Couro Caveira Couro Legítimo + Pedra Preto 20 ,2018-05-23 00:00:00,2018-05-24 10:50:11,Negative,Entrega
+30be2b9bc6bb32324fed2b589f427790,a42738f16ac41ee9a00fb0508283dd15,1,,"Não veio o produto que eu queria, veio foi outro produto estou chateado com a loja gosto muito da loja lannister mas dessa vez me chateou",2018-04-26 00:00:00,2018-04-27 00:40:04,Negative,Produto
+0cd96cc6f2fb57d0276dde659e920165,1454fd9eec5f4140bdbea254680361e5,1,,"O produto é de péssima qualidade, a imagem é descrição não são fiéis ao produto",2017-12-21 00:00:00,2017-12-21 20:05:49,Negative,Qualidade
+27ef9d40acc62d6b59fbe1bcb72708c5,2833a586d04517b0c18e17c24ae684c3,4,,NÃO GOSTEI PQ TIVE DE BUSCAR NOS CORREIOS ,2018-08-24 00:00:00,2018-08-27 14:09:28,Positive,entrega
+e9096d0d59b5855d14ff336482e5d25b,e6f9e405ce45b165458e7f5e14398ee5,2,,Não gostei ,2017-05-13 00:00:00,2017-05-14 22:51:13,Negative,descontentamento
+95f6091632c358022c75d7c6e0e3b232,2c19f031e843a243a60bdff55edc668e,1,,Produto incompleto,2018-04-10 00:00:00,2018-04-13 11:09:47,Negative,incompleto
+9ba3ea546eff9441538fec7fd1afa11b,8a57df5bc496d7439886b2f23b58f56e,4,Muito bom ,Eu recomendaria ,2018-08-07 00:00:00,2018-08-08 13:48:06,Positive,recomendação
+4f29f8cf81c5c0339f009e16f2ddc17d,82f4c933483d577ca9f00f49b1203155,1,produto não entregue,"meu produto não foi entregue, querem que eu retire no correio que é do outro lado da cidade, eu paguei para entregar na minha casa.",2018-08-03 00:00:00,2018-08-03 16:18:56,Negative,entrega
+ff8af1fe69e57b28a7cc862a2ae15ae2,412d2be13fcba6c139d5c9998e77a7c6,5,Maravilhoso,Super funciona,2018-08-21 00:00:00,2018-08-21 16:42:12,Positive,funcionalidade
+7c8fbd4c984132ef1fa2db65da186aef,98d15743f8e48c8e46b0798e8620a0e5,5,,Produto entregue corretamente e dentro do prazo,2018-03-24 00:00:00,2018-03-24 21:27:19,Positive,entrega
+6e0b1f8e0de9fc84b3586033d02e333a,04d545b51bf8586200b03f1e22db97e2,3,,"fixação média, mas bons para o cotidiano",2017-11-01 00:00:00,2017-11-02 00:03:29,Neutral,qualidade
+e5d1a27419e34686dc7f4eaedfbfa290,f723300ed4370482630acdfa2d5209a1,1,,Efetuei uma compra de dois produtos iguais e veio a penas um e até presente data nada foi resolvido,2018-03-15 00:00:00,2018-03-15 11:25:51,Negative,problema
+55e7223cc9cf2266d2b5c94587727239,9c8b3e3a0c6ba4c5497158fe7aa2a1d6,4,,"Produto igual descrito na imagem, entrega realizada antes do prazo.. Muito bom, recomendo!",2017-11-23 00:00:00,2017-11-24 09:15:03,Positive,satisfação
+dc615b58826813d9e0a4c69608794fc1,ba0bb30d772cfeebd2419935f389cb2e,1,Veio faltando um rolo,"Veio faltando um rolo de papel de parede. Como vou ter neném na semana que vem, vou querer meu dinheiro de volta, pois não vai dar tempo de chegar outro rolo caso vcs mandem. Eu vou devolver esse ",2018-07-10 00:00:00,2018-07-11 01:54:28,Negative,Devolução
+18fe9f34aace3c9cfcd34712cead1208,73cb4ac4aba9d15a0db382e16fc9c784,1,,"Produto que sinais de uso , manchado , marcado e quebrado ",2018-03-27 00:00:00,2018-03-27 22:20:21,Negative,Danificado
+0d3891246f5f2340a60591ccd29968cf,fc9d434ce58e80e3ce78dd7f69e22bd4,5,,"Estou muito satisfeita com a loja, obrigada!!!!",2017-12-22 00:00:00,2017-12-25 13:45:24,Positive,Satisfação
+0efba16b0b710b355f5b74bd1d866fd0,e9f3ac5f695705ef6cd2678f8b7595e7,5,,Loja maravilhosa! DVD excelente.,2018-02-06 00:00:00,2018-02-10 14:30:01,Positive,Satisfação
+4f065935e9c6ee0e47a0b3a6796267d7,a72c7ab8344502cd9a7614aa0af4ab68,2,,"Recebi o produto e o mesmo veio dobrado ao meio, acredito que para efeito de transporte. Acontece que o Material do produto (PVC) é muito ruim de modelar e tirar a dobra que ficou.",2018-04-19 00:00:00,2018-04-20 15:54:24,Negative,Danificado
+a2d700a4b89e5eeb12658561977042fb,5beb64ae1902fb292d8148537bc85808,4,,Muito boa mas pra quem tá iniciando melhor a fio laser ,2018-01-18 00:00:00,2018-02-09 20:40:47,Positive,Inadequado
+f495b89455116ac326d54a32ee939a00,2dee1b58f6f3c724427ad545adf6d5e4,1,,"Boa noite 
+O produto não foi entregue e ainda nem tive explicações. Gostaria de ajuda quanto este relato. 
+Obrigada! ",2018-04-07 00:00:00,2018-04-07 23:05:19,Negative,Entrega
+6fb1715795328cdf252138caab988d20,ed869c0c89353ad056e1e883e4be35bd,3,Sim,Faltou 1 luminária. Estou aguardando o envio.,2018-08-16 00:00:00,2018-08-18 12:40:29,Neutral,Falta
+656c89bf1b1c60eae99dadffc7aa3792,9a8cd6b0ac8e80fe4e72e9de1aee04cf,4,Ok,Tudo certinho,2018-05-03 00:00:00,2018-05-06 12:53:16,Positive,Satisfação
+9f124ac27e49ada976178ea0454bcf5f,988601ceae0e294c4482e8ef89e4bfd7,5,Muito bom,"Chegou bem antes, ainda não testei",2018-07-07 00:00:00,2018-07-09 17:47:51,Positive,Entrega
+a096ee30cd6f0374e5e793269e8f0800,b91ca0418b6f2ae549bb6f356eee80cb,3,Insatisfeito,"Foi enviado o tamanho para cama de casal (1.38 x1.88) sendo que comprei para cama tamanho queen (1,68 x 1,98). Já solicitei a troca.",2018-07-12 00:00:00,2018-07-13 10:43:22,Neutral,Tamanho
+120980da39df0ca09a4105031214c374,da730a4d617d48b8e8d136ef1f86915d,5,,Tapete maravilhoso,2018-05-10 00:00:00,2018-05-14 10:54:25,Positive,Qualidade
+7c18c32515c12cfcb7c4254b59f43b68,b20a448c655e1a13099ec0a1fdfc01ca,5,,Eu gostei veio conforme a foto. Eu adorei,2017-07-07 00:00:00,2017-07-08 02:04:46,Positive,Conformidade
+02d9a2a7e641ca7c6d6c7a58d79e2c9e,478e6ea13625ffcbd107d95b614d79b1,5,,Produto com qualidade boa ,2017-12-06 00:00:00,2017-12-06 20:54:19,Positive,Qualidade
+0d3d00c8aa1297e13757d182ea813f2d,99902f632e0a578e6995f6291e0e6cb8,5,Excelente produto,"Tratando-se de Tramontina não precisa apresentação. Mas o produto é muito bom. Segurança na cozinha é fundamental. A fixação das facas é muito firme. Por isso, não tenha duvidas em fixá- lo na parede",2018-08-29 00:00:00,2018-08-30 11:12:01,Positive,Segurança
+97f07e03fa42ed1b34112357e6494415,f593228a7a25e9633ff78a4ce0d0d4cc,3,,"Excelente produto, correto, bem embalado mas com entrega excessivamente demorada, considerando que o mesmo é um medicamento.",2018-03-06 00:00:00,2018-03-06 15:39:02,Neutral,Entrega
+dc4ca62cd3baf3b7e965e30d859d54d5,5845efeb1a7164fc3885f465a37ebd46,5,,Ótima loja e o brinquedo meu filho adoro ,2017-11-15 00:00:00,2017-11-17 21:54:48,Positive,Satisfação
+c26b6df817496dec9356ec34768f8b85,cdf4b0d5611fbf52e84ea0dc45f5ba8e,1,Não recomendo,"Recebi a caixa lacrada, mas a caixa do relógio estava vazia. Procurei um site de confiança para comprar meu relógio e acabei recebendo uma caixa vazia. Isso é um absurdo.",2018-07-29 00:00:00,2018-07-29 22:43:26,Negative,Fraude
+f228dd6fee66568cede962423139fe7c,7c259a397799aa0b7043c30ff9d042a5,2,,insatisfação 1,2017-08-19 00:00:00,2017-08-19 12:43:08,Negative,Insatisfação
+1238139eea3ce571733a7331c89a549c,1c3942a6bfebaf529e695c920baacb0f,5,,"Ótima compra,foi rápida e no dia da entrega correta. Parabéns!",2018-08-17 00:00:00,2018-08-18 01:37:07,Positive,Entrega
+e9b21b34be2c8ee04b531996af8dae03,1bacdc28aad23d1396a3fd39fdaa6c4f,5,,Recebi o produto antes do prazo combinado..o produto era o que eu esperava.,2017-02-10 00:00:00,2017-02-11 13:33:09,Positive,Satisfação
+728f66365ed1cdc4b28a0ad89e18a920,e422d0e263d60b29075b7369ade6ace3,3,,"Foi recebido dentro do acordado, mas poderia ser mais rápido.",2017-11-30 00:00:00,2017-11-30 17:48:12,Neutral,Entrega
+2a74b0559eb58fc1ff842ecc999594cb,b50a7d7b24d9089159085f878aecfad0,5,,"Estou acostumada a comprar produtos pelo baratheon. Super confiável, transparência, qualidade e agilidade. Super recomendo.",2017-08-25 00:00:00,2017-08-29 21:45:57,Positive,Confiabilidade
+dec92ea6d80912145863fda1cc53da18,27a70a8fdf1c9edcfa01d463b45a5b03,1,,Nao recebi o produto ainda. Preciso com urgência. Estou aguardando.,2018-08-15 00:00:00,2018-08-15 12:12:16,Negative,Demora
+ffe4b0eb9c831fb681f3606b8a2d4510,de1404a068c6c8c909897886a314bad7,5,,"Produto chegou bem embalado, e atendeu minhas expectativas.
+Super recomendo!!
+Parabéns Equipe baratheon.",2016-10-27 00:00:00,2016-10-30 00:27:55,Positive,Satisfação
+14c804b13febb208b20fbe02af53d806,06544096bb7077c0f701d0d6f660e11f,5,,Ameiiiiiiiii o produto....,2017-04-11 00:00:00,2017-05-12 19:30:09,Positive,Satisfação
+bc411d740ec7edaed657df29563c24f6,4f7a5a0f703ed480db529b81affc0c46,3,,"Nao gostei do produto, nao limpa a corrente conforme fala no anuncio",2017-05-16 00:00:00,2017-05-17 13:39:18,Neutral,Decepcção
+b6561bfd1efd7c5a283baaf0e29e3ef3,7c3b36d6d12476de27c371da33153e82,4,,"Muito bom o produto
+Superou nossas expectativas ",2017-11-17 00:00:00,2017-11-18 12:09:22,Positive,Satisfação
+9fc1ef2d9eef8c641861596d9a9268e7,68fb895df51e234a55fbf5c30c873fd2,5,maravilhoso!,"Ameeeeei em tudo o produto, chegou beeem antes da data prevista, só elogios! Continuem assim",2018-04-26 00:00:00,2018-04-26 17:36:16,Positive,Satisfação
+55ca839e5ffc75ef40ae517ca23ab446,abe83805a67ed7f77964c988b79f5598,4,recomendo,"Produto entregue no prazo, bom preço.",2018-05-19 00:00:00,2018-05-21 18:44:52,Positive,Satisfação
+5c7b2ce6682290f2b982118dc415cc05,9edf857fb745380a09bf319e39843439,1,,O peoduto veio com defeito,2018-06-16 00:00:00,2018-06-16 23:19:01,Negative,Defeito
+fc72e62098006b6c29b8dc53a2e0339b,adf094db594ac7282fe50859f69cdb31,5,Muito bom,Recebi o produto corretamente. Entrega rápida. Recomendo!!,2018-06-19 00:00:00,2018-06-19 20:18:35,Positive,Entrega
+d9fbcd4580292ce5cddfe9abd4a4e38f,22d03f81f36cfd05e90af56d5dc63e74,4,otimo,compra perfeita e entrega ok,2018-08-17 00:00:00,2018-08-19 10:35:45,Positive,Compra
+e0590f3d1cbac27a49be4a68af46e8be,c66d52ab7ee1f262449a1c5aad867d82,1,,Toner não funciona. Impressão de péssima qualidade. Quase não dá pra ver a impressão ,2017-09-27 00:00:00,2017-09-28 00:14:42,Negative,Qualidade
+6ff582eacf68f54cf0b790fab3f54e33,9792283e8d46d73ee4a3d91fc3264a50,1,,O produto consta como entregue mas nao recebi,2018-04-14 00:00:00,2018-04-17 16:13:31,Negative,Entrega
+128c507602eef71e8e4ccc5206707507,4f7e398a1ddb1c349465b42b6865c60b,1,,N gostei do produto n era oq imaginei nem oq eu eeperava,2017-06-13 00:00:00,2017-06-14 10:15:26,Negative,Expectativa
+ea1ed075e7f1ea608e0430aa71e82618,1d4eedab93656360bfea837a37784384,5,Bom,Mesmo com a greve chegou rapido,2018-05-26 00:00:00,2018-05-29 01:40:03,Positive,Entrega
+4a0bb05675071f4c7752b5cbeab9d8cf,c8f6b2cfd4ae525f62e7f2af94f529d7,2,,Custa muito,2018-03-30 00:00:00,2018-03-30 10:41:37,Negative,Preço
+5f3e9c42fa03c034ba2d5345ffab59e7,0b8f73a9816cb775a1bf1492c3bca4e7,1,,"O produto é totalmente de má qualidade, as ""bolinhas"" são na verdade adesivos de papel, e as latas vem completamente preta por dentro, podiam ser limpas pelo menos.",2017-12-01 00:00:00,2017-12-01 22:33:16,Negative,Qualidade
+4ce45d5c203668b1ebbea788abb64f88,f9989a770fe566738df2291e09cddee0,4,,Demorou um pouco mais chegou.,2017-07-01 00:00:00,2017-07-02 11:17:39,Positive,Demora
+2e5e54e3d81566f8835aae0743be9942,9d00e586fa5fcb774ed90678f734fb49,5,,Atendeu todas as espectativas..,2018-01-21 00:00:00,2018-01-22 20:19:20,Positive,Satisfação
+6f4f5126dab7c1122bb3902c04299e13,f16290559c863b848c56bd040fe3831c,1,,nao recebi o produto,2018-03-18 00:00:00,2018-03-20 15:10:03,Negative,Entrega
+ce69d996ebe3e0f0c24895caee128438,3bfd4e221ebf6b1a72ee73a74bdeec8b,5,,OBRIGADO PELA ATENÇÃO MINHA COMPRA FOI ENTREGUE ATE ANTES DO PRAZO,2017-03-04 00:00:00,2017-03-07 12:12:12,Positive,Satisfação
+a2bb2d1f3d6ccd3f1a589983b74c6729,03d9d682de9c41158e00e17ee26d9070,5,Excelente,Rápido e eficaz,2018-08-15 00:00:00,2018-08-17 19:19:36,Positive,Eficiência
+428e280e9b21ab46db739d57d83e4081,946fbd026e6cdf0c0b3c2f6a5d8a149b,5,,Muito satisfeita!!!!,2017-11-05 00:00:00,2017-11-07 08:53:14,Positive,Satisfação
+9bbbe36fa2273f2250d370223564cbd4,c633513c5486bd512a2a23de725cd7cd,5,recomendo,produto entregue antes do tempo indicado.,2018-08-07 00:00:00,2018-08-07 20:46:57,Positive,Entrega
+b82140b507a274935cacd94152d2d414,ae60b17185a7a0d74929448e21803329,4,,Chegou antes do prazo previsto. Estou muito satisfeita.,2017-11-23 00:00:00,2017-11-24 11:37:22,Positive,Satisfação
+01bfd0bfc47e36c6a6203969ca9c3e92,6d97e3d5d9043bb4fa4f8fd0b4d9f230,1,,"lannister deveria cancelar essa parceria pois a empresa targaryen é um embuste , é fraudulenta , agiu de má fé . Essa empresa denigre a imagem das lannister.com ... Estou no aguardo do meu reembolso",2017-10-04 00:00:00,2017-10-04 15:57:28,Negative,Fraude
+378f0d32fe38ad2db1888d6cf4ef6b80,dacd9ea86285f197d0b7495e8af14781,1,Produto errado,"Pedi o produto na cor cinza e recebi na cor bege, pela burocracia para troca, tive que ficar com esse mesmo,
+Pessimima experiência, erro primario.",2018-05-01 00:00:00,2018-05-04 01:52:36,Negative,Erro
+08a1b9ab2c8ef32b5771b6f3f0ce3678,0ac372f92fbec55ca27ef4fa99a6a13a,5,,Farei novos pedidos;,2018-01-25 00:00:00,2018-01-25 21:44:46,Positive,Satisfação
+b21a99650e26aaf3cab33847b7cf0568,ef3308b4c2a242ab54303e2965646069,5,,"O relógio é lindo demais e com uma ótima qualidade, chegou bem antes do prazo !!",2017-05-18 00:00:00,2017-05-21 12:13:53,Positive,Quality
+51533acfb4fcd3a80f17c0537668c2cf,8cf5db9be7a8932fb7cb01964d811b7b,1,,A descrição do produto não confere. Disseram que era pintura eletrostática e era papel. ,2017-12-06 00:00:00,2017-12-07 15:33:17,Negative,Description
+165ef4b44bf335d0e443727b4b7c3564,95ade9e6c80f923bf69bb522ba96a7d0,5,,"Produto melhor do que eu esperava. Chegou antes do prazo, cabe em qualquer lugar, não toma espaço nenhum. Amamos",2018-03-09 00:00:00,2018-03-10 08:43:28,Positive,Quality
+4a15380556c3c4a8fb8661bac03ad27d,7159096c5aa9be77f7f0c26c01ee9793,1,,Preciso saber se existe um prazo para receber meu produto ou se meu pedido será cancelado? ,2018-04-08 00:00:00,2018-04-08 14:17:49,Negative,Shipping
+3ba1a7ddae6d123a1d54e7f6c9fac135,1671068b64a9cdbffb5bdba38a07382f,2,,Difícil acompanhar a entrega. Rastreamento não entra,2017-07-22 00:00:00,2017-07-23 14:37:56,Negative,Tracking
+6d864f6b064786c40c3c3040878b0e41,ad4098a257676ea4d394fb3bbbf36ca3,1,,Não recebi minha mercadoria e estou muito insatisfeita pois já é a segunda vez que acontece. Aguardo solução.,2018-03-25 00:00:00,2018-03-27 10:47:09,Negative,Loss
+9c2894aa0cc9e22b3866005973fa3a95,c9aca7a39b1655e0d52070203567e664,4,,"Chegou antes do previsto, muito bom!",2017-11-11 00:00:00,2017-11-11 19:02:29,Positive,Delivery
+5f30cce57d39804ff528c5f3a5041746,8b2fb881ec8d04ffa5bc7a27833ad984,4,,"Da compra a entrega tudo certo,quanto ao ventilador,ainda não foi instalado.",2017-03-22 00:00:00,2017-03-23 03:35:14,Positive,Satisfaction
+b0c07f7491a102daf3c65a20f352c9fd,280f9004a1b9504ffc4f40635f13e5f1,5,,"O produto chegou corretamente, do jeito que encomendei. ",2018-01-31 00:00:00,2018-02-01 15:15:44,Positive,Accuracy
+76e76375f85f230b1f5f17aaf9d81aa5,055a2893cb600bebc05a16d06e3de36f,5,,Produto de qualidade e entregue antes do prazo,2017-08-09 00:00:00,2017-08-12 13:12:52,Positive,Quality
+0e06f1d5d590b0003c3cd14894fcc031,8ff63166365b5335a836e2e7be70eeea,5,,MUITO SATISFEITA PRODUTO DE OTIMA QUALIDADE,2017-07-13 00:00:00,2017-08-28 23:35:55,Positive,Qualidade
+d97f5c6ac030f84fcc52155f5b157b3c,627bcc1ede93534cd39bf82a8357f0a8,5,,Melhor site de compras pela internet!,2018-02-23 00:00:00,2018-03-01 19:13:13,Positive,Site
+60db274b0cd3f806710b6e1f2eeb5a60,13e1891808a2b6afe2585a176433637d,5,,Prático e bom!,2017-06-07 00:00:00,2017-06-09 18:18:36,Positive,Produto
+f5d189ab72d3c1ebdc5fa7ad4baef8e6,6933367fed43572e9c92d801392b1e65,4,,Recebi o produto conforme combinado ,2017-08-25 00:00:00,2017-08-27 20:58:22,Positive,Entrega
+5cff2df468494d6247bfaaf5c808032f,1097d35f1e7f8972fb78c8a135090ca8,1,,"Efetuei a compra de 3 pendentes. Ocorre que recebi o pedido INCOMPLETO, dos 3 pendentes recebi APENAS 2, já enviei 2 e-mails para lannister e até agora não obtive nenhum retorno. ",2017-09-13 00:00:00,2017-09-15 14:03:08,Negative,Problema
+14de294340945261b95158b4ad46204c,8e1d1de0ffc6127b3fbda09aba9fe9b4,5,TD certo,Falta testar em quadra mas aparentemente TD ok,2018-05-10 00:00:00,2018-05-10 21:02:18,Positive,Expectativa
+81773f3bdcd86da8d155e9de9a2df8e7,a6aca33fc83c5123ddd8a3e92d825d48,4,,Super recomendo,2017-09-30 00:00:00,2017-09-30 19:08:29,Positive,Recomendacao
+85a48a61085433ef3f98efe4ce7a07a2,b399edffb45924aa34e06ccfab7513bf,5,,"Então... Fiquei surpresa em receber a mercadoria antes do prazo previsto para entrega.
+Estou muito satisfeita com os serviços prestados.",2017-11-25 00:00:00,2017-11-26 08:28:29,Positive,Entrega
+833164c13e3b8b4d46ab310f3543bfdf,661e77bbf3e487db278f9fdef584550b,1,,Entregaram somente 1 das quatro cadeiras depois do prazo estabelecido ,2017-10-18 00:00:00,2017-10-18 23:22:05,Negative,Problema
+7d11a1c5fd7b536288d74c4ea62d9128,03b218d39c422c250f389120c531b61f,5,,"Eu recomendo muito o produto, além de tudo a entrega foi muito rápida.",2017-01-19 00:00:00,2017-01-22 02:11:20,Positive,Recomendacao
+fb42b6ba523c69532c9f061dc37e9c33,6b026a0a382ef161c512318a3b1edbe1,5,,"Entregue antes prazo, corretamente.",2017-12-30 00:00:00,2018-01-01 17:18:00,Positive,Prazo
+05ab0cea4ae36ead822c315fdbba32b8,7a3d9b3ab1e5b13b14eb818050343b5b,5,Top,"Recomendo.
+DEUS abençoe.",2018-08-28 00:00:00,2018-08-29 02:16:56,Positive,Recomendo
+4000ccc06b1f8beb3e90fbbbc14d103f,21ab5b80c7c152432a699cde9af9a04c,1,,"Como ja informei fiz a solicitação de apenas 1 produto me enviaram 2 estou solicitando o cancelamento e ninguém me retorna, estou de cara com o desinteresse das lannister .com com o cliente . ",2017-06-01 00:00:00,2017-06-06 20:56:53,Negative,Desinteresse
+87d9eddf40bbc408188c450e54cc4909,7b636347d9f87d9b9a48755fd8495709,4,,"Só ñ gostei porque paguei o frete e mesmo assim tive que buscar no correio
+",2017-12-13 00:00:00,2017-12-15 09:01:00,Positive,Frete
+32d179a6f2b3c495f62dfde07792f3d3,4c5d1f62e7eaa8c0f05fbe1b048ee690,4,,ola comprei dois relógios. somente um chegou.,2017-12-02 00:00:00,2017-12-05 12:03:25,Positive,Entrega
+9a1f2df20e4a8fbf7c50f83d1b5c86a3,808fbd7ff181351baf5d9ececab82258,1,,Só recebi metade dos produtos que eu paguei...,2018-03-23 00:00:00,2018-03-27 00:23:17,Negative,Entrega
+06a57dad2f28c6697a6c2599ce590a5e,e7fe3e8da4d6c39f4216d00309b965ba,4,,Muito bom recomendo!,2017-04-28 00:00:00,2017-04-30 12:09:38,Positive,Recomendo
+91e8678a39caede9a935f51483e1c78b,83924e024872f99a5ff6ba31d7161b91,5,,Amei exatamente como eu queria ,2018-06-23 00:00:00,2018-06-24 20:16:15,Positive,Produto
+1a60285790764bec870a9ec51de826c6,3e77cb3c65a1bac64d0516085c2dda55,1,,"Apesar da credibilidade da empresa lannister, o produto não chegou no prazo estipulado. Continuo aguardando a encomenda.",2017-09-07 00:00:00,2017-09-08 14:26:15,Negative,Prazo
+370020f6c53f71b71e6e0edb678d410c,da3c95552f6afd61ddc95ce17dc71606,5,,A entrega foi muito antes do prazo. Obrigada!,2018-03-28 00:00:00,2018-03-28 18:02:19,Positive,Entrega
+75ed80f68d731eeb23e6b508e5cb9fbd,ccbd198eb55e22f3b2240d1605961c5f,2,,Gostei mas veio com a mola de apoio das folhas quebrada de resto está perfeita ,2017-08-02 00:00:00,2017-08-02 17:17:10,Negative,Damage
+bb494afa424c413a384b1e548c98b82c,1879b2219f6eeb88592378483e06c702,1,,Espero que me envie meu pedido o mais rápido possível para que eu possa avaliar o trabalho de vocês ,2018-04-06 00:00:00,2018-04-07 21:24:41,Negative,Shipping
+1a3b1b7b0f406cef6e42939359d0d601,2e1205ef23c9d6445449283ddfe660ad,2,Diferente ,"O produto está diferente da foto, deveriam colocar exatamente o que será enviado.",2018-08-22 00:00:00,2018-08-23 02:23:47,Negative,Description
+28c48ed624ccf5855344639da4ffb854,862cca64868df4c3a3f0058a93aef465,2,não recomendo ,Recebi somente uma parte dos produtos.,2018-04-27 00:00:00,2018-04-29 21:54:53,Negative,MissingItem
+9282f8481d3fff93b5fc444eb5c934e2,c0800c1006480bed22d5ec0b593c2cd0,4,,"Produto top pra quem que apaixonado por fazer drinks, recomendo o produto e a loja tbm que entregou no até antes do prazo.",2017-03-16 00:00:00,2017-03-20 17:38:20,Positive,Quality
+d0cf723144715e66cea360b7f257f534,81197e2ef0c78f09e8ffd8a87efaf57b,1,,Só recebi um tapete e comprei 2,2017-12-29 00:00:00,2017-12-29 23:00:05,Negative,MissingItem
+91e72b8e75a257a1246a8043fb7b8970,8b4b9c5ca102be3acc343372eac85e12,4,,Recebi o produto dentro do prazo e dentro do combinado. Aprovado!. Com certeza indico.,2017-08-15 00:00:00,2017-08-17 01:17:47,Positive,Satisfaction
+9384b807a6db7f34a52e30075814b3f6,c5a04e8b14a30499f45857da5edfea7e,1,,Eu nao recebi meu produto. Ninguem me informa o que fazer. Já liguei e mandei email. ,2017-06-04 00:00:00,2017-06-06 09:55:36,Negative,Support
+e4741bb551bc40d2312544583d00c50d,88f429aa6b53507756ba75c293cc4040,5,,Tudo ok funcionando....super recomendável. ,2018-04-10 00:00:00,2018-04-11 00:54:30,Positive,Quality
+80ff76b15a78528ff96ad43525dc8e80,4d4d7ad98b37eef086b111e3db16257d,5,,"Entrega muito rápida, muito antes do prazo.
+Excelente.",2018-01-14 00:00:00,2018-01-15 14:37:33,Positive,Shipping
+494af718c1ccb09bddb22988e8e9b8e5,188ee57c8c41550345490675b44167be,5,,"recebi o produto em perfeita condições, muito feliz com a aquisição do produto.Indico as lojas lannister a todos meus amigos.entrega dentro do prazo, minha filha está feliz com o presente que ganhou ",2017-10-14 00:00:00,2017-10-19 18:04:12,Positive,Satisfaction
+52904c55231d8fcd78353a9000b84ddc,7b1dc739a78d04563a4fd62f5a6b454f,5,,Recebi o produto conforme o descrito e antes do tempo empresa Boa e séria ,2018-01-10 00:00:00,2018-01-10 21:21:54,Positive,Satisfaction
+7a10ae911a5e44542d71e2a5f58d060a,184caad9d2255768d98251b3715e8e8d,5,Um cubo muito bonito,O cubo é legal e a entrega foi no prazo.,2018-05-08 00:00:00,2018-05-14 23:03:02,Positive,Satisfaction
+87981d12280d1e19c37fbd4495d737cc,f5dd4c037b81efb0d1ea5d0f7d8beddf,5,,"Adorei, a minha compra foi entregue bem antes do prazo estimado pela loja e não tive problemas nenhum com o produto. ",2017-12-17 00:00:00,2017-12-18 11:47:18,Positive,Satisfaction
+bb4401d6d6edd338e4ad12ce0faa2d8c,64212621110bae7f5310d5737a9c8e53,4,,Entrega rápida,2017-12-21 00:00:00,2017-12-22 19:06:24,Positive,Delivery
+1ae4100b35bcffc90fa53912c98c935f,bae57c09bbe07561fcbfefd604dafba8,1,,"Estou extremamente chateado , o produto nao chegou eu nao consigo fala com a loja.",2018-01-24 00:00:00,2018-01-24 09:22:38,Negative,Disappointment
+8fc172bd4d34fb47b91d0f941588cea5,f9ca536e1ef897f153c183d72ba141bb,1,,"Referente ao pedido que comprei, duas carenagem uma do lado esquerdo e uma do lado direito, so chego a do lado esquerdo, esta faltando a do mado direito, queria saber quando vai chegar ; ",2018-04-20 00:00:00,2018-04-20 19:21:56,Negative,MissingItem
+3d02f130442ef7e76dff6d39a71e16f3,26a25b8924d3410c6237cef523646975,5,super recomendo,Atendimento além da minha expectativa.,2018-07-10 00:00:00,2018-07-13 17:45:03,Positive,Service
+e9d6c2b4ada6520b6bc6c3935ad17042,b29e21660ec21d241b0b2fdb161bf7d8,4,,O produto chegou em perfeitas condições e muito antes do prazo esperado.muito obrigado.,2017-07-21 00:00:00,2017-08-01 09:41:53,Positive,Satisfaction
+fc3ee4545231cf6cee8d1bb5af5962a5,2ea2e9d43eeeec020af7c136c91858cc,4,,Muito boa a loja,2017-03-22 00:00:00,2017-03-22 21:36:35,Positive,Satisfaction
+1e39301e37ad6658793dfe56c6e0c077,5820dd9ea37cacf01bfff5a4b9ccfb13,1,,produto atrasado sem resposta da loja ,2017-12-22 00:00:00,2017-12-27 12:39:23,Negative,atraso
+c140344b5c44fe7ae2e88a432eacaf2a,2518a3eb047912b58514fc2f405ea73a,5,,Super recomendo ,2017-03-21 00:00:00,2017-03-22 07:05:40,Positive,recomendação
+45e5e5b10a6f617c8ac726b21513fbc6,accd923380006cc7eb4df308538f9cfd,4,Muito bom!,"Muito bom o produto, bonito e com boa qualidade de acabamento e som!",2018-08-16 00:00:00,2018-08-24 20:59:29,Positive,qualidade
+26dadcf4b72c2e8be1b8838d7386e96c,38b5a7a908e197731bb3e8e7f43abc06,4,,Referente a NF veio sem o valor do frete.,2017-08-08 00:00:00,2017-08-09 10:51:20,Positive,fatura
+87e27b28502790db98956163815abb52,61cc521d6e411ba1d58a700c828665d6,1,Reclamação,"Bom dia.
+O produto veio quebrado. 
+Quero a troca.",2018-08-12 00:00:00,2018-08-13 14:34:14,Negative,danificado
+082eb17b6aa03398be816eeb2a66928f,1bc003426b11b20491aa5b7810c9cbf2,3,,Achei o material ruim,2018-08-29 00:00:00,2018-08-29 23:06:00,Neutral,material
+2f48a889d5738776ab5180f2b4fbb4e5,2fe324febf907e3ea3f2aa9650869fa5,1,,Porque não me entregaram? Gostaria de saber o porquê.,2017-04-09 00:00:00,2017-04-09 09:56:36,Negative,entrega
+957e8d3243cd4ee63f026aaaebbc19ba,6324e65e2ee9229b276012aef741e036,5,,muito rapido eficiencia mesmo espantoso,2018-04-12 00:00:00,2018-04-17 00:28:05,Positive,eficiência
+4a809ddd49bbebe893c34ee5b4f7fbaf,814449e266f5cbff53f6e336abd1dd5a,1,,o produto não chegou,2017-09-26 00:00:00,2017-09-29 11:08:59,Negative,perda
+b9ba64eb1f226e7d7417f0d23faa722b,583bf04daf3f2e41c6e2522cc467867c,1,Produto não entregue ,"Meu produto não foi entregue e está constatado como entregue...
+",2018-07-31 00:00:00,2018-07-31 23:45:14,Negative,entrega
+214f0fc23bb53be4ac063fa53f3a07bb,6bc3888289830fea0d2ed7c54501fbea,1,,Até agora não recebi,2017-05-10 00:00:00,2017-05-10 17:33:12,Negative,entrega
+8ae0d71d20971d700dd4474b37d1eacd,5f2e2fd04b4cc06cc8a3e8ceddfb67a5,5,,ótimo produto,2017-07-26 00:00:00,2017-07-27 23:01:39,Positive,produto
+6884f44aaf0927d8ea2a3b452a6ae46e,6e1d72c49d6aa8e6a4c5670c6ae13c72,4,super recomendo,O PRODUTO É BONITO.,2018-07-25 00:00:00,2018-07-27 04:31:36,Positive,produto
+e11e331528b0858e4fadc6214c73736c,3791546188451960cd4606d482b3658e,1,,"A entrega foi feita corretamente, dentro do prazo estimado, porem o poduto é de baixíssima qualidade. Nao vale a pena!",2018-04-10 00:00:00,2018-04-13 10:54:13,Negative,qualidade
+07d5dcbf44b0fb418dce274ed67a905c,dfe5f68118c2576143240b8d78e5940a,4,,a espera do reembolso. ou cancelarei o pagamento,2017-04-21 00:00:00,2017-04-24 12:20:46,Positive,reembolso
+03ccc1453f9e06d7bda13b87eb24806d,7e9d429736ca906b27567eceda90f4b6,2,a pensar recomendação,Comprei um produto e me enviaram outro similar sem me perguntar se eu queria a troca,2018-07-10 00:00:00,2018-07-11 03:00:24,Negative,troca
+e07549ef5311abcc92ba1784b093fb56,136cce7faa42fdb2cefd53fdc79a6098,2,,fiquei triste por n ter me atendido.,2017-05-13 00:00:00,2017-05-13 20:25:42,Negative,atendimento
+03beaf5ac79cd309b02e12a354f629b7,57bc74eb1e10edbb55d22d71b35d9b72,5,,"Comprei a capa da ABC design para um carrinho da Graco, modelo Gotham. Ficou muito bom. Os dois assentos estão bem protegidos. Além disso, o produto foi entregue antes do prazo. Recomendo!",2018-08-14 00:00:00,2018-08-14 20:37:20,Positive,produto
+a279ef15cd689ae2d883504e69357df6,6bc6eef38b5af8cc3669240983585814,3,,Veio tudo nos conformes.. :),2017-12-11 00:00:00,2017-12-13 18:31:28,Neutral,conforme
+899664c99c5e5e703203c1e9a038c330,6312fe819ee5e06c67b72c308c97ae91,5,,"Loja boa recomendo,pedido chegou antes do prazo.",2017-07-01 00:00:00,2017-07-03 11:08:48,Positive,loja
+6762ff902922adab5b71e086a20c3ba5,b53182a21556b268f4379515546be86e,5,,"Ótimo produto! Produto de ótima qualidade, material bom, bem feito e cor muito bonita! E a entrega como sempre dentro do prazo! ",2018-03-22 00:00:00,2018-03-22 22:12:28,Positive,Qualidade
+cb4d42d764f6bdb7a5fb3bb9ce001cc7,a2bcbea8668a0d93334cf7f7fafe921d,4,tudo ok,chegou tudo conforme combinado.,2018-03-08 00:00:00,2018-09-12 16:44:10,Positive,Entrega
+08583ca89a82fe5d444ba1ea74207d09,ff3a45ee744a7c1f8096d2e72c1a23e4,5,,Muito bom produto minha mae adorou estão de parabéns tudo no prazo certinho,2017-05-16 00:00:00,2017-05-19 14:19:13,Positive,Satisfação
+f8520bfca96df761faec14a2937e7075,bede49402c31f79ae1ea5fea8e67593f,1,,Cancelei o produto e não recebi o voucher de reembolso.,2017-03-23 00:00:00,2017-03-30 21:14:49,Negative,Reembolso
+c27d249bf194633c43767e22eb0493d6,6c98fa39891b33399785aeac3d7ee926,1,,"A entregaga foi prometida em um certo tempo. depois apareceu que estava atrasada e seria entregue no dia 24 de março, até agora nada. confirem a voltagem que é de 110 w.
+Não posso avaliar esta empres",2017-03-26 00:00:00,2017-03-26 15:25:43,Negative,Atraso
+4e4d04285b519268ef766361d7cb6e53,46bbd69cb8d68f6c34fc754e569b4630,4,Produto com cor diferente,"O produto é de boa qualidade, porém, comprei na cor branco e recebi na cor rosa. Não efetuei a troca pois para a utilização a cor não iria interferir, e estava com urgência.",2018-07-03 00:00:00,2018-07-04 11:26:38,Positive,Cor
+576be0983fe6b22998548de842b9efff,3eb6be637ceb5d426e6b80ca225d40f6,1,,"Nunca tive problema com as lojas lannister, mais dessa vez me mandaram o produto errado e inferior quero cancelar .",2018-04-06 00:00:00,2018-04-07 00:24:43,Negative,Erro
+7fe5ed76cb1a4deab53e1b297faac0b3,bd00d34f6838a36ae481384a997575ec,5,,MUITO BOA NOTA 1000,2018-03-01 00:00:00,2018-03-02 01:38:26,Positive,Satisfação
+b0c678d9f28c1207e602edb07323a486,da0831d4484d6bb80afb9ddc8c12068c,1,,Não deu dois dias a pelicula solto. Qualidade muito ruim ,2017-05-17 00:00:00,2017-05-18 10:46:11,Negative,Qualidade
+cba1d1955caf382d7e1d81ddb2b501d6,1a246d78fa3f7c563a0b27ea0b1639bc,5,Muito bom,Chego muito antes do dia previsto. E é maior do que eu esperava meu filho amou ,2018-08-09 00:00:00,2018-08-12 00:10:46,Positive,Entrega
+574578f8fd0d240b84b8965a5f425edb,53022bc7203c0c8ce655a82521c8867c,1,,"Qualidade do produto deixa muuuuito a desejar. O baratheon foi perfeito, mas o produto é muito ruim, não recomendo sua compra a ninguém.",2017-10-07 00:00:00,2017-10-10 14:19:47,Negative,Qualidade
+49b7467edba591584aa8935a3ab26fa8,42bd28552ea6f85e74f4a7ddd47705e8,5,,PRODUTO DE BOA QUALIDADE E BONITO,2017-09-09 00:00:00,2017-09-12 10:32:51,Positive,Qualidade
+370faeeb24ab9ea0468920b89953da1f,bdfd44c4a136b8a4a7f9feeab5095a1d,4,,"VEIO COM LACRE DA CAIXA RASGADO , MAIS ESTAVA TUDO CERTO.",2018-02-15 00:00:00,2018-02-19 20:37:43,Positive,Embalação
+61df21845d99d8f27e751cbc434c134a,f161d2927f0847f8fd74ebeb8a7b3a80,5,,Adorei o site recomendo comprei e chegou antes do prazo que foi dado,2017-07-20 00:00:00,2017-07-25 11:52:36,Positive,Entrega
+57a84a0bb3c84121414fb1815fbed687,ec24ea9acb22b2520d36d72a75eab525,1,,Estou aguardando há semanas e até hj nada ,2017-10-28 00:00:00,2017-10-29 16:33:56,Negative,Demora
+16dd1214a6f9a62fa22ad4830aa479c2,0036887767dea4bd43b1a88cd0d9477a,5,,Muito satisfeita com a compra e com a empresa!,2017-10-24 00:00:00,2017-10-24 19:41:59,Positive,Satisfação
+acfb6d9ce6ec5c1e280685acc49a84a3,c32295e5877c879f156074c086bb536e,5,,OTIMO E LINDO,2018-01-24 00:00:00,2018-01-25 01:25:36,Positive,Produtos
+99effb512b1835ce5d7097eba79959a4,6fa2b34b44af3aa81c0b080d0c133338,5,BOM,"Chegou muito antes do prazo que estipularam....adorei!!!
+Material bom!",2018-06-08 00:00:00,2018-06-09 00:55:42,Positive,Entrega
+26b5f1042cef33e1d46be7806ef39250,49bf06962eeb0701f8757f0a7d6d74d1,3,,"Solicitei o cancelamento dessa compra, entrei em contato várias vezes e todos os atendentes confirmaram que a compra foi cancelada mas no site continua como pedido a caminho.",2017-04-08 00:00:00,2017-04-13 11:42:41,Neutral,Cancelamento
+bdda3080dbe9735256cdde6a05d53ae3,141f547cc0f5d65f5eb35f3bcc632818,1,Decepcionado.,"Todo correto, exceto o produto que é de péssima qualidade.",2018-08-16 00:00:00,2018-08-16 16:21:59,Negative,Qualidade
+1501c8389523a9274c4fe0608d4c50ec,595f0b273d4e8ffd1efbad2beb3b3a9c,5,,Ótimo produto. Ótima qualidade! Produto entregue muito antes do prazo.,2017-07-11 00:00:00,2017-07-14 01:49:19,Positive,Qualidade
+8f3e7bc414b4b12b784746537eb42f34,4f1330720e5aa2d61a474c63620fc42b,1,,"É uma falta de responsabilidade por parte da firma,por conseguinte, das lannister, em propagandear um tempo de entrega que não é cumprido.",2018-02-17 00:00:00,2018-02-17 12:34:54,Negative,Entrega
+6dd5f3daee067faf238a31f69bae2990,b523567b39b4a0bd6dad69bff2e7004c,5,,"Achei muito bonita
+",2018-01-07 00:00:00,2018-01-07 14:52:17,Positive,Design
+b4722acf07ffc2ebf10df6d3ce9089c1,4b87488fb6269f8321508923b95da4d6,5,,eu adorei... e é uma gracinha... estava doida p chegar..é um produto de otima qualidade,2018-06-16 00:00:00,2018-06-20 15:28:28,Positive,Qualidade
+552e93fbf1f61cceb9d082c74e199d1b,4bc6bfbf65a140de5b9803eefad6ef41,2,,a loja como sempre entrega no prazo mas o produto nao recomendo ele nao funcionou ate hoje e nao sei onde levar.,2017-05-03 00:00:00,2017-05-07 16:01:46,Negative,Funcionamento
+59ff4fa0e46094ccca34a9c477280eaf,c485c8c1af9c0ead19b156d7a971905d,4,,"A empresa enteegou no prazo estipulado, porem o material do produto nao é bom quanto o esperado. Principalmente o revestimento do fundo da mala! ",2017-05-31 00:00:00,2017-06-01 00:47:21,Positive,Materiais
+d0bc460a51f5a4e6813a03f4d0092ac3,26ac15c4f69145c3a0ce4f2ebccd2a84,5,,Produto bom relativo ao preço,2017-12-28 00:00:00,2017-12-28 12:26:10,Positive,Preço
+2f66b4a5b8cde483956cd19547545158,832e5f3e2e98919a84d3e224bd9c21ed,4,,Gostei do produto e chegou bem antes do prazo!,2017-06-17 00:00:00,2017-06-19 17:51:13,Positive,Entrega
+597312daca8539590e53e4e5bb789bd2,ccddd1bb47228d484521b1d3613e7b28,3,Recebi apenas um ,"Boa tarde. Recebi apenas o livro coaching ministerial. Fico no aguardo de um retorno sobre o outro livro.
+
+Desde ja agradeço a atenção.
+
+Lincoln Santos Lopes.",2018-05-09 00:00:00,2018-05-09 20:34:39,Neutral,Atendimento
+e7c82b9fb4f3d634c56895962343a961,04cb4d9e4f236cd2d6d42de8f1eea4ae,1,,"A loja me enviou um produto errado, comprei um produto de quase R$600 reais e me enviaram borracha de relógio de plástico.",2017-06-02 00:00:00,2017-06-03 14:59:22,Negative,Erro
+4cebcc7b79a66a9f226e3ea56dd92641,f747f82cd6f4094876b1df81c7a50145,1,,Ja tem mais de 30 dias da compra e ate agora nada da mercadoria... ,2017-03-29 00:00:00,2017-03-31 11:01:03,Negative,entrega
+e8a5e2cb951e14f8bfc93df726c2f9b9,2b79deb9a99d3d4dfecbf19beb6d2847,4,,Sem comentários ,2017-06-14 00:00:00,2017-06-14 21:54:28,Positive,nenhum
+8566d94f7bf3bedbb4ca6a29725fc382,7845a2492ab1b4f2cf3d56c7b8da1446,5,,chegou antes do prometido,2018-01-27 00:00:00,2018-01-30 19:18:27,Positive,entrega
+4c96587b4e685bf6fee407c85a6acce7,d31bf98bc1f5a409da2c22085a8a7140,1,,Frustrante não receber o Produto no Prazo. .,2017-09-08 00:00:00,2017-09-10 17:32:53,Negative,entrega
+f327f4d8d10dbdf26edc2a8b417c1aab,0bfa29f2e2ca95b17ab75e7ecf1f9df8,5,,"O produto é péssimo, não conserva a temperatura do líquido e ainda fica quente por fora. Entretanto não o que reclamar da loja: entregou bem antes do prazo.",2017-06-21 00:00:00,2017-06-28 23:54:43,Positive,produto
+7494d871faec5af3406e43ce906bd341,5cca397d52ba2f962523520cc83db7ba,5,,"produto muito bom , adorei",2018-04-13 00:00:00,2018-04-16 20:50:31,Positive,produto
+08528f70f579f0c830189efc523d2182,03310aa823a66056268a3bab36e827fb,1,Produto errado,"Entrega do produto diferente do solicitado
+Aguardo orientação para a troca",2018-08-03 00:00:00,2018-08-06 00:09:52,Negative,entrega
+6f329eacc783bae484a0855b7acc0e6a,71c903bedef48954734ef47b8a9be312,5,,Voltarei a comprar,2018-02-27 00:00:00,2018-02-28 10:08:24,Positive,satisfação
+e5e21765bbf1e8ea17fd4554349478c4,42a9a8505ab685983ac28e300ba47c2d,5,,Chegou muito rápido! =D,2018-06-13 00:00:00,2018-06-16 14:05:45,Positive,entrega
+78b7f4f9651bcc08f412556e8f5012ed,a03ac1d748cc1533566bf2c8199159d4,1,Não entrega do produto,Falta de respeito com o cliente.,2018-08-26 00:00:00,2018-08-26 10:32:33,Negative,atendimento
+1b0aeb52456b2f2546b38dc63c588309,85f900f229f817bf7e71ed0c9fdb4fa3,5,Muito bom ,Ótimo perfume recomendo,2018-04-26 00:00:00,2018-04-28 13:40:52,Positive,Perfume
+3bd5d48fa8493912e63d025f29aba975,f80896ddec0878ff2475719a8784d53c,4,Entrega rápida!,"Estou mais que impressionado com a rapidez da entrega. Só acho que poderia melhorar na embalagem, as canetas chegaram soltas dentro da caixa, o que pode ser preocupante. ",2018-08-29 00:00:00,2018-08-30 01:12:14,Positive,Entrega
+45cd71d3a05dd5c9916800d713a47c98,24157de329cfc5610de79f904534eab4,5,,"Recebi no prazo, e estou satisfeita. Recomendo o site. ",2018-03-15 00:00:00,2018-03-16 01:22:57,Positive,Satisfação
+9386623e4633ecab3bac4782dbded49c,0afcd5d6405dd1fbe9554f4ffa99d2b8,1,,"comprei o produto e até agora nada, dizem q está nos correios, se fosse pra eu buscar em algum lugar, teria comprado em loja física",2017-08-13 00:00:00,2017-08-14 16:47:46,Negative,Entrega
+918bf584904e2b47f9ced85fc1b68147,6fafa8b999b250ad0dbbc4dad2f5aaf5,5,,Entrega antes do prazo. Meu filho amou.,2018-02-01 00:00:00,2018-02-02 12:08:22,Positive,Entrega
+4fce8c660bdc692db94049b1380df74a,5d897972f7c8ca3878faa6d297a0173e,1,,"Até agora não recebir meu produto na minha residência. 
+Fico muito triste pois essa é minha primeira compra pelo baratheon e fiquei insatisfeita.",2017-06-15 00:00:00,2017-06-20 02:27:47,Negative,Entrega
+9e777134822164c128bef9faee9dbb84,34dd52587fd9744fa3850f58049bb93f,1,,aguardo solucionar a entrega errada,2017-07-19 00:00:00,2017-07-22 14:01:07,Negative,Entrega
+06f47dacd0575e592bf6a17e922ce6cd,82348f1b5f24ac795fa9320e02c49553,1,não recebi ainda,aqui está descrevendo como entregue só que ate agora não recebi,2018-06-28 00:00:00,2018-06-29 16:34:46,Negative,Entrega
+cb52e47f51f3f3019f3d4addf6997994,994486484c66c852cd60fed6ff0da2f9,1,,O produto já passou da data de entrega e não consigo saber o que aconteceu. Até agora nada. ,2017-12-15 00:00:00,2017-12-15 10:57:28,Negative,Entrega
+9f01954c193e7c43f43537d9f7945743,54889af87c9d52034e56647c18e0fc8d,5,,Continui assim,2017-12-19 00:00:00,2017-12-19 22:49:13,Positive,Satisfação
+cbe7e6af895bfed54eff174d62feadb1,fa09bf06f137e4496f69f730fd93dcaf,1,Não recebi o produto,"Não posso avaliar pois não recebi o produto. Estou MT chateada, nunca tinha acontecido isso c uma compra no site da lannister. No site diz que produto foi entregue em Cascavel - PR. Eu moro no RJ ",2018-06-27 00:00:00,2018-06-29 23:58:19,Negative,Não recebi
+34dba7ae5185ca7a33532effb4c3c806,3dd3af0c0ea3929f82a3851cfb25f0a3,5,,Ótimo produto,2017-10-24 00:00:00,2017-10-25 02:38:29,Positive,Ótimo
+b745d0f08a555fda17316ed0d65d240c,f338343b96ced9d8ba7f84a53fd69a40,5,Excelente ,Produto excelente!,2018-07-07 00:00:00,2018-07-10 00:37:53,Positive,Excelente
+28746c076a77d8b7d3a8bc47dab28f94,380a3824a3077f718ff3e99534666bda,5,Excelente,Entrega rápida e produtos corretos....,2018-07-14 00:00:00,2018-07-16 16:12:48,Positive,Entrega rápida
+aa7e11d7f7bb3bcfab161ab84dca6a8f,9711d975b961355b4b5d636857e48498,1,,"Mau atendimento, recebi o aviso da mercadoria no último dia do prazo dos correios. ",2018-07-01 00:00:00,2018-07-03 21:34:07,Negative,Mau atendimento
+53e7c828efabbc616ad8dc58e6726d14,672b1bba837c3aa34b3e8ddd95ba6eab,4,,"Uma boa pilha, para aparelhos mais para quem procura pra usar no controle do Xbox one, não dá certo pq fica se auto desconectando do videogame uma pena comprei apenas para isso.",2017-12-09 00:00:00,2017-12-09 15:38:20,Positive,Produto defeituoso
+134b1fc7ace58cee0fb0b883c1422860,6f45fec2b3df1efa2877044cda7a6143,1,,Os produtivos não foram entregues até o presente momento. A expectativa de recebimento foi frustrada. O valor foi debitado do cartão. Não recomendo a compra com esse fornecedor. CUIDADO!,2018-04-06 00:00:00,2018-04-06 07:36:10,Negative,Não entregue
+4bab4145a3ba25c8e9cc964ebbe509cc,69097064067ca87a7fec01db107c5af3,3,Luminária pendente ok,"Demorou muito pra ter uma resposta ou nota do produto, devido aos jogos da copa (segundo informações no pedido).
+Mesmo assim chegou antes do prazo....produto respondeu as expectativas !!!",2018-07-01 00:00:00,2018-07-03 20:32:53,Neutral,Demora
+9e309b1a0e7144f4807f78be26080a88,8f33d31c2e4218814fa61caecbd724c2,4,,Só fico triste por não receber o produto em casa e ter que ir retirá-lo na agência dos Correios.,2018-08-04 00:00:00,2018-08-04 17:18:12,Positive,Entrega incompleta
+f50897c4d20c2a6b268582720e56a01a,e33994eb7c5e18cf46ade6e474b1e831,1,,"preciso receber esse produto , deve ter sido entregue a outra pessoa",2018-08-07 00:00:00,2018-08-08 13:48:45,Negative,Entrega errada
+ff36173f9868b67adc0de74c459cc97c,5ab1b7017955abafee1aaf11eb8a8105,3,,"Apesar da entrega dentro do prazo, o tempo é longo comparando-se anoutras compras que costumo fazer via internet",2017-08-29 00:00:00,2017-08-29 21:05:46,Neutral,entrega
+549040aae5213653436366a82608a154,2033a4586b5bec3229ebc1675a8ae092,5,Entrega antes do prazo,"Produto lindo, ótimo melhor q esperava",2018-06-20 00:00:00,2018-06-21 01:44:04,Positive,produto
+63e483778ee275ebf59901b8a524a1aa,d622712ad2613e0e96681da439b83a8c,5,,Produto entregue conforme anunciado e entregue dentro do prazo.,2017-08-29 00:00:00,2017-08-30 20:19:50,Positive,entrega
+f6d8ed35059a840e9e211585bb6ef4bb,8fce31c913563c7a93802d8c2cf758b2,5,,"Gostei muito do produto, entregue bem embalado, antes da data prevista!",2017-02-15 00:00:00,2017-02-16 13:32:24,Positive,produto
+c96f26de74c03f495f40d96e1ad8733d,3bb5b510c269261066a258389a2e00d7,5,,Recebi antes do prazo e tudo certo. ,2018-08-11 00:00:00,2018-09-12 18:45:49,Positive,entrega
+984249d2715d33ff34ad594c530d98e5,734e66350ff1d845ab707409554c76c4,1,não recomendado,Não recebi minha compra dentro do prazo. Estou aguardando mas parece que a única solução dada pelo site é cancelar o pedido (o que não vai acontecer). Preciso do produto! Aguardo retorno,2018-08-19 00:00:00,2018-08-21 10:13:01,Negative,entrega
+03e7de3d54348786a0f77fdc8aafa72c,ff07e8cf368d59bc41752e3648994b36,5,,"super recomendo, todas as compras chegam direitinho do jeito que encomendei e antes do prazo,",2017-10-21 00:00:00,2017-10-24 18:01:25,Positive,entrega
+e8613520f682d9cdcca0c9e03c3774c1,b0fea5446bb8ef92a53f062f4851be03,1,,Ainda não recebi o produto...,2017-12-20 00:00:00,2017-12-22 19:42:39,Negative,entrega
+2a59beba7976c0a7b37915ea31d870dd,f369bf4e7c4a7d5fe6d4efb3d7ea24da,5,,Tudo certo e chegou rapidinho,2017-05-11 00:00:00,2017-05-12 23:12:34,Positive,entrega
+cd4bf82b3756772a7d67c77ad196071b,36e980f3cbdf9a14bd099f32b2e46ee7,5,recomendo,entrega rápida,2018-08-25 00:00:00,2018-08-27 11:25:41,Positive,entrega
+90988cd04fde47aa06f5d327ef3cd6e8,4ae136c7611e6052ec06035442490f24,1,,Ola estou muito descontente com o serviço o produto e de pequeno porte e ate momento n chegou na minha casa já comprei objetos de maior valores e nunca tive problema já este,2017-11-11 00:00:00,2017-11-11 14:37:11,Negative,Descontente
+693b9aa5975e95df050f3bb384ad5675,446461e627059dcc66c0d83df1d3fadf,5,Super rápida a enttega,"Entregou antes da data, e o produto bem embalado.super recomendo.",2018-05-11 00:00:00,2018-05-11 23:44:27,Positive,Recomendo
+e0181247c23250dec2b425630f3e9932,eedb09f615e5d17f4367396623933751,5,Muito bom.,"Produto muito bom, e foi entregue antes do prazo. ",2018-06-15 00:00:00,2018-06-15 21:13:15,Positive,Satisfeito
+6ac16b17f6a7fa6ed5d5aaed7b3f110f,f2f616e4c56d8103f49253d232898fa6,5,,É confiável comprar nas lannister...recomendo,2018-01-08 00:00:00,2018-01-09 04:12:30,Positive,Confiável
+780477713286727c411925083703bb39,20400ea65a0eadb957f1fe55f3e1756a,5,,produto bom e entrega antes do prazo estabelecido.,2018-04-20 00:00:00,2018-04-25 18:45:23,Positive,Satisfeito
+e4bebcfc5687911d15a24b367da4d756,8dc67de08c1738a90e70f62f2920b432,5,,EQUIPE ESTÁ DE PARABÉNS!!!,2017-02-02 00:00:00,2017-02-02 22:55:52,Positive,Elogio
+d14cf7c0fa598ccf5e6bb34bd20f7eed,db8551232150d37b0f71902146aba978,3,,"Eu fiz o pedido de duas Bíblias na cor azul, mas recebi na cor preto.
+Quero trocar ao menos uma pela cor certa (azul).
+
+Att.",2017-06-12 00:00:00,2017-06-12 20:09:05,Neutral,Troca
+6dbfe359f8c1a54383f49856a89df4e2,1030193a05167a7f359eac22342727c7,1,Comprei 02 recebi 01 lona,"Comprei 02 produtos (lonas para esteiras LX 150 da MOVEMENT) faturados no meu cartão de crédito e apenas 01 chegou na minha residência.
+Tenho a nota fiscal. Se quiser envio.",2018-06-22 00:00:00,2018-06-23 10:16:58,Negative,Entrega
+214226199f522f3cee10f628bb700eb7,6c04e18419b0d30c6ba8401b3edd95a3,1,,Ainda nao recebi o produto. ,2017-12-21 00:00:00,2017-12-23 04:11:44,Negative,Atraso
+ec2d7cefd2f64b13174c7eabb9ac2a66,1e7d25f611e794f9614dd3e10a8596e7,1,o produto não chegou,"A data da entrega era dia 23/08, já estamos no dia 27/08 e não tenho nenhuma posição de porque o produto não foi entregue. Estou extremamente irritada e insatisfeita.",2018-08-25 00:00:00,2018-08-28 01:24:25,Negative,Insatisfeito
+bbc36eaacdc8b5d25ae856796c824d19,4d1d3523aeda82887c2875955783ba2f,3,,"Um dos produtos veio incorreto, eu pedi 3 produtos iguais e veio um diferente, estou no aguardo para resolver esta troca.",2017-07-07 00:00:00,2017-07-08 15:35:15,Neutral,Troca
+f67c215f6e2b0e5d7d4cfdd598e823ae,c83bfcbbc1e49ea80f7a77732efa3d48,1,ATRASO ENORME NA ENTREGA,A entrega está muuuuito atrasada e não recebi nenhum retorno a respeito.,2018-07-27 00:00:00,2018-07-27 13:15:54,Negative,Entrega
+d713665425af0b92768a22b383c0e4e8,125380a45478fae5bd5466553f2ed928,3,Recomendo ,"Chegou bem rápido e parece ser bom, só vou descobrir com o uso, a capa para o sofá de 3 lugares veio um pouco menor a largura veio 1,46, mas a de 2 lugares veio no tamanho certo.",2018-08-29 00:00:00,2018-08-29 14:53:56,Neutral,Tamanho
+b509bc7debfe2738d062146b9d43b096,ae290dfa003291158e45547b06ee3251,1,,Produto de péssima qualidade!,2018-04-17 00:00:00,2018-04-20 16:11:10,Negative,Qualidade
+e29f7c51e2f51f86dd77aa5b8d1e05b8,2e00d902c42dd12ee7858aa92c7e7c1e,5,,entrega super rápida!,2017-11-27 00:00:00,2017-11-30 10:16:20,Positive,Entrega
+8a6fd9121c0b0d55f9f1eb3ccee692ef,ba5bea3d3350015cf0511a06893b7617,5,ok,facil de montar,2018-06-15 00:00:00,2018-06-16 19:17:23,Positive,Montagem
+1da2e56ec0f9bab88fa08b03925709cb,736414f61ce49a5c19e5b4700fa96d92,4,,"Muito leve, fino e simples. ",2018-06-15 00:00:00,2018-06-18 00:44:01,Positive,Design
+b7906b07bc84ed275fee8751e5bb8863,883781be689361196e762b3dbeed6cce,5,,Ótimo produto melhor do que eu esperava ,2017-07-28 00:00:00,2017-08-01 16:27:28,Positive,Satisfação
+3d45e89e52bc59b61e21266882c75323,b16644ef8d90f85510ad8fc9741edd46,5,,Muito satisfeito,2018-01-27 00:00:00,2018-01-29 21:29:14,Positive,Satisfação
+b8e44af3ab79cf792eb316e8ae88232e,ac9e4245e041d3da53604ad5c2e352ef,5,,Ótimo produto e qualidade. Chegou no prazo estipulado.,2017-03-02 00:00:00,2017-03-04 14:59:47,Positive,Qualidade
+d067be6418df2bd478433c2fc7a7fd25,9c9519dbd0554cfc5c787fdc7fa8ff42,4,,"Só recebi um dos dois produtos, mas até agora tudo ocorreu bem",2018-08-08 00:00:00,2018-08-09 15:23:24,Positive,Partial Shipment
+535123f01c39643fb05abed6ed0a4779,0886f12bc4f3770e8660c836cd58abbd,3,,Demorou um pouco a mais que de costume mas dentro do prazo,2017-09-02 00:00:00,2017-09-04 02:01:08,Neutral,Delay
+b8c9e3f4cfde65c08ae97318037136d5,5e119c2064983e3218e5a34c5b54b2a3,5,Porta Retratos,Ótimo produto!!! Chegou muito antes da data prevista!!!,2018-08-30 00:00:00,2018-09-03 13:31:02,Positive,Early Arrival
+510d02aef132b4ff53868ac5252189be,21ff9e52b420083bfc502b827916d069,5,,"Produto bom e entrega satisfatória.
+
+",2017-07-12 00:00:00,2017-07-17 08:57:53,Positive,Satisfaction
+d369cb2feb24adca233998445b4b23b0,601aeff176a15b40925c874c87b0cc16,5,,Chegou antes do prazo estipulado. ,2017-08-19 00:00:00,2017-08-19 23:41:08,Positive,Early Arrival
+02ab568c48760903bd69b7257a197bc3,40ccf6af09b0aadbf3e2710fb2f17715,5,Excelente aquisição,"A bomba é ótima, não dói e é fácil de ser utilizada.",2018-08-04 00:00:00,2018-08-07 23:45:53,Positive,Quality
+4a0c09be13ef72afa6e548c532cc5e4e,49693494d8f42b42b80c8241976f8460,5,,muito bom produto,2017-05-19 00:00:00,2017-05-20 05:47:18,Positive,Satisfaction
+05c115e82333328431774e0e7764abde,0b4b622bf03bb66e9d44bc4b86c20dff,3,,...........................,2018-02-22 00:00:00,2018-02-26 13:40:28,Neutral,Missing
+2e37c586e0e266a5afd68888d8c980a8,a3a7ac8f07fa7b6b6d24e489a43b479d,1,,"Nao posso avalia um produto que ainda nao recebi
+se fosse para avalia eu daria 0",2017-05-07 00:00:00,2017-05-09 10:33:14,Negative,Not Received
+88a2f90d037d09dd8041621531e1b9ab,320dcf288de15e4ff06ebbfce4e42c78,3,,"Esperava maior compressão.
+
+",2018-08-31 00:00:00,2018-08-31 23:49:27,Neutral,Disappointment
+9b4e558d233110a9bd8598541fd9aee7,c5f8207301eae78cb829cb3df3755196,5,,"Além do produto ser excelente, fui mt bm atendida e o produto foi entregue bm antes do prazo.... Super recomendo, o vendedor está de parabéns!!! Muito Obrigado!!! Super satisfeita...",2017-12-07 00:00:00,2017-12-08 01:46:00,Positive,Excelente
+a7f1e7d8ba475cecdc9d4b7c73187313,78803193be3bdf95bc16a5d9271aedb8,1,,"Boa noite.
+
+Comprei 3 produtos, e recebi apenas 1, estou aguardando um retorno ref. aos demais produtos comprados.
+
+Aguardo retorno breve.",2018-01-10 00:00:00,2018-01-10 23:09:22,Negative,Entrega
+124473a11fe4db09ce56b99a2fca57f7,0f637da50b3c7da105d5a5c6579110d7,4,,O relógio em si não é tão bonito. É muito grande e o material parece frágil pro preço. Mas a loja entregou antes e vem embalado. ,2017-07-27 00:00:00,2017-07-28 02:18:36,Positive,Qualidade
+942b5dd9ddea3fcc8e399bbbf64a8f88,42c74febe4e2c8abef75d91fc0bfe0af,1,,Comprei Balde Da Original Recebi Balde da Antártica Boa ,2018-06-13 00:00:00,2018-06-13 22:08:02,Negative,Substituição
+449d97baf7a3c839fe26ca92b224c3f0,4e9909164c9d3f4d58d9428b6e09d523,4,Super recomendo,Produto chegou bem antes do prazo previsto. Ainda não instalei + é exatamente como descrito.,2018-08-30 00:00:00,2018-08-31 20:57:34,Positive,Entrega
+4249487f998c20cd1fac5b0345b92579,873d881b77cf19f2dc893b76bb10eedb,1,,"Comprei dois lençóis, paguei frete caro. E a minha surpresa quando recebo, ao invés de dois lençóis veio apenas um. Empresa mal caráter. Nem entrou em contato.",2018-01-23 00:00:00,2018-01-23 18:49:33,Negative,Fraude
+1e3e8e031ffa18e9f6c7ca098f110f9e,27a14f1949c308b236684c6b7732eb03,3,,Gostei bastante,2018-03-08 00:00:00,2018-03-10 14:47:39,Neutral,Satisfação
+40fd52232fb6c446d128808d676a9e3b,2b7715df43e5e353fabf1846cde8529b,5,Juliana,"Amei minha compra..chegou antes do prazo.Acabamento dos quadros perfeito.
+Parabéns lojas lannister e parceiros..",2018-08-01 00:00:00,2018-08-03 13:23:21,Positive,Entrega
+01b5e6a977e4c186e405f7dc6fc98764,8edbc0b60816d6644dbe422dedc06681,5,,"Chegou antes do prazo, super rápido.",2018-01-02 00:00:00,2018-01-02 14:25:48,Positive,Rapidez
+cb59e7b19573f3d12b040fe2cbc71960,fd63edd3e877295ad1dbe1d2b76b640c,3,,"tecido de baixa qualidade, esperava mais.",2017-04-04 00:00:00,2017-04-05 19:53:30,Neutral,Qualidade
+d0e65cc85544ac7aac7dd58c3659bf71,f7ae7cbe3967049e8cf9103d84155c44,1,,"Entendo que o vendedor tem que ter a preocupação de acompanhar o produto que vende e, caso perceba algum problema, informar ao comprador. Nada disso aconteceu.",2018-03-14 00:00:00,2018-03-14 14:24:18,Negative,Comunicação
+b2ff3b1ce530ed992c66bbb1ea3df7eb,b7085490200f5a1f838eb937d05b4b4a,5,,MUITO OBRIGADA !,2017-04-18 00:00:00,2017-04-21 12:51:40,Positive,Agradecimento
+4468ac1449f217cfb02de99d68752ae8,0c6f709251c3df262aeb79458ad96a1d,1,,"Recebi a capa errada, maior que o celular. Vou ter que devolver. E cancelar a pagamento.",2018-03-10 00:00:00,2018-03-12 18:09:46,Negative,Devolução
+cb322115a57768d0836e8f6653427f2a,86f3eab0f6458fbf53389a14fc8ce71a,5,,O produto chegou antes da data prevista e sem contratempos,2017-04-20 00:00:00,2017-04-20 21:43:04,Positive,Entrega
+7a4ff06f10c27d6295bf175058046744,14083f06e3e4bf1cd90b09251b0b7061,5,,Produto chegou antes do prazo.,2018-02-03 00:00:00,2018-02-05 00:17:09,Positive,Entrega
+d5346a5b8665ad1139f2d7384498731f,0b9bb234d95f41600497d59b42087c39,5,Recomendo,Chegou antes do prazo e ainda veio um brinde,2018-08-30 00:00:00,2018-09-03 12:29:44,Positive,Entrega
+9ee73742033782063488efa3e5ecd739,a17d59822796f1d50132863fd085f109,4,,"custo beneficio otimo
+entrega no prazo
+parabens",2017-05-20 00:00:00,2017-05-23 00:50:32,Positive,Satisfação
+35e163e3c761ec5e518a06db71e9ac6b,dabde7f69f293cf7ab67a2b346573c07,5,,Sem questionamento,2017-08-08 00:00:00,2017-08-10 15:44:40,Positive,Avaliação
+8aa852b7d428143c839d4e0e244b0747,79b64ea5b697b2e014789fe969dd50a0,5,,"Recomendo essa loja, produto?chegou bem antes do esperado. ",2017-05-31 00:00:00,2017-06-04 14:25:10,Positive,Recomendação
+1c7bd4e0879a8a879db9538449498c53,3aa8bb26ca992439ef2b340e0de63e78,5,,"produto, tampa laterais da yes, muito bom e a loja nunca tive problemas. ",2017-12-29 00:00:00,2017-12-30 22:57:09,Positive,Satisfação
+5e88454903e8e5dff1302a1703749aea,2e99a8c55fe4b528eb671351410cd81d,5,,"bom produto, entrega no prazo",2017-08-11 00:00:00,2017-08-12 01:39:29,Positive,Entrega
+7902c58f342818decef404237205227a,f44bd380c9a5926518a4714089e68c89,1,,"Quando colocar toalha felpuda que seja e não foi.
+",2017-08-02 00:00:00,2017-08-03 00:27:21,Negative,Produto
+e0099c43696d7a18a1142e8164ae4139,294bc47f2c556ebbec32a74c4811efd5,1,,Produto nao chegou até agora. Uma vergonha.. Não recomendo! ,2018-03-23 00:00:00,2018-03-23 10:10:02,Negative,Entrega
+50fb726887f44e8cf1079927b8c3e192,b92fa055c4f004d4ae52eccce4efbe5f,3,,o produto é bom,2018-03-06 00:00:00,2018-03-07 15:32:38,Neutral,Produto
+1e715cdc9c87384f35b21f947028d3c2,973099d5fd52c77163406f2eba72dfc6,1,,Demora demais pra entregar,2017-12-16 00:00:00,2017-12-16 20:36:54,Negative,Entrega
+9445f5a87f969feee2e3c426df78f73b,9644729cf104f7870436481d24456834,5,,"ÓTIMO, RECOMENDO",2017-08-31 00:00:00,2017-08-31 18:17:19,Positive,Recomendação
+296dc3ff70114cb24296f418bd9beb8e,0e40a411ec0cb464b5d17a84ff95cc25,4,,"Recebi o produto super direitinho e estava funcionando super bem! Porém, o led agora não funciona mais :( ",2017-07-20 00:00:00,2017-07-24 16:23:45,Positive,Defeito
+908815167426d61dec603697dbf3d5de,b0aa6adc10b3bd14eae812d2f50cd2f1,5,,Lindo edredom ,2017-12-24 00:00:00,2017-12-25 19:09:49,Positive,Design
+3ec4c330b02e03be73276e9abef30c9d,9e0ce3f44bcfc81171be7c5362887b80,1,,"Péssima qualidade do produto, hoje (13/07/201/), usei pela primeira vez e a já esta descosturando.
+Quero que os senhores resolva este problema.",2018-07-10 00:00:00,2018-07-13 13:59:35,Negative,Qualidade
+838e8b6a83214bde89a46a2726f7debb,aec9735c10ae64b07f60d33908e5b58a,5,,"Parabéns ao stark, produto entregue bem antes do prazo previsto, estou muito satisfeito.",2017-11-25 00:00:00,2017-11-27 10:18:34,Positive,Entrega
+1cb6fafc815bcf706cd9adfc2b8d6b3a,9540c8c39b1ba6b1d92483e4bfc9759e,2,Produto veio defeito,Produto veio torto na ponta onde medi,2018-05-22 00:00:00,2018-05-25 04:55:56,Negative,Damage
+4b66c183ce9196fbcc04914da33fe239,791d454dd290baaf30d599c6183d7489,5,,"o produto estava sem estoque , recebi o vale compra mas não consigo abrir para ver o codigo. Favor verificar e enviar novamente.
+Obrigada",2017-09-21 00:00:00,2017-09-21 11:19:05,Positive,Stock
+4c9bbcb9db117c63ae53fffef4475c04,c7dd323224f4c34e9014d0a89e987b47,5,Entrega Rápida,Produto chegou bem antes do previsto! Muito bom!,2018-08-23 00:00:00,2018-08-25 17:05:55,Positive,Delivery
+38af3151c827312103c69412538600ad,c7cecd72d8b7b272d7373802da9b302e,2,,"Pois por baratheon é mais rápido. 
+Por exemplo 
+Na compra no baratheon agente compra hoje. 
+Exemplo. 
+
+Na sexta-feira chega o produto que agente comprou de
+Essa loja chegou faiz na data que foi co",2017-04-07 00:00:00,2017-04-10 01:33:30,Negative,Comparison
+35d73714645a1dc9e9dffb65bd297d9f,8e5148bee82a7e42c5f9ba76161dc51a,4,,Produto de boa qualidade. Custo benefício ótimos e a entrega foi antes do previsto.,2018-02-07 00:00:00,2018-02-07 21:38:59,Positive,Quality
+a1c1d42b3455fa06424b89f557e10b64,0ad02b6f33a90fe5d09e0b416287857f,4,Muito bom,Sempre comprei pela lannister.Nunca tive problema. Recomendo.,2018-05-24 00:00:00,2018-05-26 22:10:51,Positive,Recommend
+9980f3a5664ad72cfe3d078359078397,cb599c234fc71be7c137179b6d473a30,1,,Não recebi o produto...Não fui orientado....Não me ligaram....Estou muito puto!,2018-02-24 00:00:00,2018-02-24 20:09:52,Negative,Missing
+c202443e4c0b2e9bd21ca3829f5ebcf8,98b1e2ab7ac5c2be52f3e1d74ce5b18e,5,,"De acordo com o solicitado , atendeu tds as minhas espectativas .",2017-10-24 00:00:00,2017-10-26 00:28:10,Positive,Expectation
+27bb376bec6bca489f766c0f27e776e4,cda991534f8532948f833dcfb0f3ad42,5,,"Super rápido,produto perfeita condição.",2017-10-25 00:00:00,2017-10-25 14:24:33,Positive,Speed
+ea116c09746af3c565eed3492a1e62e8,bf0f1a792476855668552e27ec7d263f,5,,recebi conforme solicitado controle de tv sony,2018-01-10 00:00:00,2018-01-10 21:02:37,Positive,Satisfaction
+b42955e5003fa4e9449770fb8b50d30d,1f186ad4ad389666cd9482ce1942038d,2,,Demorou mas entregou!,2017-10-01 00:00:00,2017-10-02 06:10:08,Negative,Entrega
+76823ada94c8861ecebcfbc7c270853f,2a3007ed051b02a0e0dd0709c0ec9cd6,1,,O tecido é grosso parece mais organza 1ue cetim....nao gostei o acabamento também é muito ruim.,2017-04-01 00:00:00,2017-04-02 13:58:50,Negative,Produto
+bede4af83a15f690f7e4bde6f29fc6b9,f3a2f6c8a6fb28bb010f660ca61dd606,4,,"O produto foi entregue no prazo combinado.
+Fiquei satisfeito com a compra.
+Desde ja agradeço aos envolvidos no processo.",2017-10-27 00:00:00,2017-10-30 10:18:28,Positive,Satisfação
+20c13f588b0f74016969c88c9a71bbab,7923b147e6c1c8ffca005ad49e4a4c5b,5,Super recomendo,OBRIGADA PELO ATENDIMENTO!,2018-05-09 00:00:00,2018-05-12 13:01:55,Positive,Atendimento
+5b89f8685fa4514218d6088dccbb8415,7efe7d821a28e5891395832097475428,1,,"Comprei 2 embalagens de um produto e foi entregue apenas 01, já enviei reclamação por e-mail e estou aguardando retorno.",2017-04-19 00:00:00,2017-04-22 14:24:01,Negative,Entrega
+3d36830d26cb7d8849bbfe785cf37aea,f97da0a16b75363e98debcd65fe1253a,5,Excelente,Otimo atendimento,2018-08-15 00:00:00,2018-08-16 22:11:40,Positive,Atendimento
+8768ba18057423d45d8dc909d5993587,2606fd314bc04c4e20265d5c09750f67,5,,Adorei recomendo.,2017-09-08 00:00:00,2017-09-13 23:44:52,Positive,Produto
+8cb15e0adcd044afb556cef1c580ea6b,9774344f0f459e094eca1d2cec55d41c,4,,Houve pequeno atraso no prazo de entrega das cadeiras.,2017-04-20 00:00:00,2017-04-22 15:07:42,Positive,Entrega
+46ccb7ce45360ffefefa20734b5f7bdd,8c1b520fb18c4cd54ac3c058faf000d5,5,,Parabéns chegou antes do prazo ótima qualidade do produto ,2018-04-03 00:00:00,2018-04-04 00:54:10,Positive,Produto
+4f4e104b6dab11686bc78cbda3c35ed0,f3d1138add2934e968eaa91ce26da835,5,Excelente!,Além de muita organização desde a emissão da nota fiscal o produto foi entregue sem nenhuma avaria!,2018-08-23 00:00:00,2018-08-24 01:50:41,Positive,Entrega
+e6c76551447474a66f5f93684ec26412,23152da25fd8a3154b39fea912376a07,2,Nota fiscal ,"Então,o produto veio corretamente, mas a nota fiscal veio com um valor muito diferente do que foi pago .
+Paguei no total 95 reais a nota veio com valor de 8,00.
+",2018-08-15 00:00:00,2018-08-16 03:25:04,Negative,Nota Fiscal
+48a6dcba6eddaebca59c14d15eab0ddd,1f52e650514a6e3621994f4a48e264fa,5,,"Entrega dentro do prazo. O produto já conhecia, recomendo!",2018-01-05 00:00:00,2018-01-05 23:54:20,Positive,Entrega
+342dbe608e5fdfc33465788c76a39a5b,ffbf2682f6e33c8cbac96e6862a95920,5,,"A transportadora é excelente recebi antes do prazo porém um dos meus produtos veio com cor divergente, espero que eu tenha um retorno.",2018-01-05 00:00:00,2018-01-06 01:28:38,Positive,Cor
+dbc23f9b8bef696da2503e01ec4a7d78,18259631aab7299bf25f83f5eac4c8d1,5,Produto Excelente,"Produto de ótima qualidade e muito bonito, Porém, o Chip code veio errado para configuração do Corolla, tive que trocar e pagar pelo outro code, do contrário não configura no carro.",2018-07-21 00:00:00,2018-08-13 13:41:03,Positive,Configuração
+69562a3ef7275da6677f3e30e5f7c24b,0b7ed5e5b6354118fdeec73b9f9fd8a9,3,,"Legual o atndimemnto
+",2017-06-17 00:00:00,2017-06-19 23:10:45,Neutral,Atendimento
+dbbb5fe1accf0166badcd572c5774b2f,68a834a7eb37c000651e94145a7102f4,3,,bom atendimento,2017-05-24 00:00:00,2017-05-24 23:01:42,Neutral,Atendimento
+81e08f9d21f22a98b82bdd1805c3b67e,7267d608584711703c4301acb424f243,5,,O produto chegou dentro do prazo e bem embalado. Gostei e recomendo.,2018-01-23 00:00:00,2018-01-24 02:15:40,Positive,Entrega
+9443d3f8de21fcee6577eb2ac1b97780,c9feff2c5d40e5902787da6c586f42f2,1,,"Paguei por duas mantas e só recebi uma, portanto, considero que o pedido foi entregue parcialmente. Solicito que o erro seja sanado.",2018-04-24 00:00:00,2018-04-24 18:22:11,Negative,Entrega
+4ece67238854406287895671afd82527,8ee5cab30019132affead27f19959ff2,5,Recomendo!,"Otimo preço, rapida entrega, recomendo... ",2018-06-03 00:00:00,2018-06-04 18:28:48,Positive,Preço
+b7063196db77db12770c76669c6342af,cab041d8d606d6c9d3165da578795340,5,,Sempre bom comprar nas lojas lannister. Confiança segurança e certeza de receber o produto é o que as lojas lannister nos transmite ,2017-06-03 00:00:00,2017-06-04 22:41:35,Positive,Confiança
+815cff546bb55bcfada78d3fc5b984b4,8aea472a57fff07c40f9c6a4caaa3234,1,propaganda enganosa,no anuncio esta como original e me enviaram um produto similiar - propaganda inganosa ,2018-07-04 00:00:00,2018-07-07 23:21:04,Negative,Fraude
+7c9cb7ff45e9858d2f156003a96deac5,f5021290eb1a1105d7b9a7445f120c3d,5,,Entregou antes do prazo valeu ótimo produto amei,2017-05-18 00:00:00,2017-05-19 21:25:03,Positive,Entrega
+15aefdc2e90c71084f40b1ab5ad42d49,5718fc130d653929872f0481438d3f66,5,,Gostei muito da loja recomendo. ,2017-03-16 00:00:00,2017-03-17 20:45:42,Positive,Recomendação
+d7e3a5ed1bf09f20a2cfcdb779412dda,4f99d1a7b0d2308edf45baa6997ac961,5,,Tudo perfeito... Adorei,2017-10-07 00:00:00,2017-10-07 21:07:41,Positive,Satisfação
+6f2d032e4d37d76e6ad18dcf65c397d2,c6d6debf53b012b5b280530352c67792,5,10,Tudo 10 muito obrigado ,2018-08-22 00:00:00,2018-08-24 21:12:05,Positive,Agradecimento
+acd3cf00b155fe49af384b283655ea4b,8a566c8bc5098ea48be7ea4929c5993a,2,,Recebi o produto porém o que mais parece é que trata-se de uma réplica muito vagabunda. Veio em uma caixa de papelão sem manual e a fragilidade do produto demonstra não ser o verdadeiro. ,2017-05-27 00:00:00,2017-05-28 14:10:15,Negative,Fraude
+1b7b9f9df09b420570c9c8c442f9ab41,dcfd7c52a6963113ae9c4e12ceebde69,3,,Esperava mais do brinquedo veio faltando parafusos os em caches dos braços veio aberto pensei em devolver depois decidir ficar ,2017-05-30 00:00:00,2017-05-31 00:18:27,Neutral,Defeito
+d752586e140f8e72c3500f09736491fd,13bddc208e2f4682972c349499746fd2,5,,O controle funciona conforme o esperado. Ótimo produto.,2018-04-04 00:00:00,2018-04-08 18:25:55,Positive,Funcionalidade
+6374665e9a62f4b5d5a3c4b289d8ac97,2beb6e42ebac795d47860b9e7afdbaa2,5,OTIMA SUPER RECOMENDO,ENTREGA SUPER RAPIDA OTIMO PRODUTO,2018-07-05 00:00:00,2018-07-06 17:10:11,Positive,Entrega
+2682dcbfddb2ed461dd3397f58d5924c,8fbf69d27f719cdac15cafeec686eb37,5,Ótimo produto,Ótima entrega antes do prazo,2018-05-15 00:00:00,2018-05-20 11:36:07,Positive,Entrega
+ab124d7374c19efd308e74e2e672fbbb,48f2d0b950703bfb145b7c3c0641b4bb,1,,"Péssima experiência, nunca mais comprarei por esse site. ",2017-09-22 00:00:00,2017-09-22 09:29:31,Negative,Insatisfacao
+11b0067cc452c0aac84f00e9b15f7f45,c9240b9e46417f83c4cbca76aa120eae,5,,Fiquei muito satisfeita,2018-03-14 00:00:00,2018-03-14 18:46:57,Positive,Satisfacao
+68d5d5465f147310b45b3ac0c09b0f3e,859c79a3ec5c558828c5f5a86e66841e,5,,"Gostei do coberto, macio, leve, aconchegante, a estampa é linda. Amei ",2018-01-25 00:00:00,2018-01-26 00:19:16,Positive,Produto
+8f51d98594cf08bcbbddfc2d2c015b8f,ebb7be9b346d08fc0d788e3b9e4bd02e,4,,Bom produto e entrega antes do prazo informado,2017-08-09 00:00:00,2017-08-10 10:49:34,Positive,Entrega
+e7e6de46729fa4be210b5b6363d80cda,9b308ef7d3e9d1bb7fa93b12b3d04c1e,5,recomendo,bom preço e entrega rápida.,2018-07-03 00:00:00,2018-07-04 15:45:40,Positive,Preco
+57bd330dfa0790001e101d067647c66c,21986117cfddd42a35f894deadbe2f95,1,,Avaliar o quê se ainda não recebi o produto?,2017-06-09 00:00:00,2017-06-09 16:43:45,Negative,Demora
+0aebc1159163dc0a43bcba90274e30aa,9c7b78b186d8f105e716025272a904b4,5,,Eu gosto sempre de.comprar na lannister ,2017-08-09 00:00:00,2017-08-09 23:29:54,Positive,Satisfacao
+2cfe9b52787853c8f008a1132d1619be,66e2e7ab183de22fa431c8fc3351bef3,2,,Já foi protocolizada junto ao stark pedido de cancelamento da compra. Estou aguardando resposta do responsável.,2018-02-15 00:00:00,2018-02-18 00:55:38,Negative,Cancelamento
+8fc663ed572dac85edc7b4f1aa77a67a,bd51fae4e79d90bca958267d6e6bee30,1,,"Vende produto indisponível, não resolve o problema do cliente, não responde os e-mails.",2017-12-02 00:00:00,2017-12-02 10:14:06,Negative,Atendimento
+681f8011c4471f9830de066737a6f5c1,151a3f0bc95fa85152c33fb906012832,3,,"Produto chegou além do prazo estipulado.
+Devido a este fato, precisei comprar outro celular para presentear meu Pai no Matal, pois o mesmo precisava ser entregue em mãos no Rio Grande do Sul.",2017-12-24 00:00:00,2017-12-26 22:57:05,Neutral,Demora
+d7fb1970cb923a57ba86ab74be5f72ad,1c215cc70a409c7297e2f0f228fd6801,4,Loja boa / correio não ,Produto enviado antes do prazo mas o horario que o correiro envio nao se encontrava ninguem em casa.,2018-05-26 00:00:00,2018-05-27 20:33:51,Positive,Entrega
+e5890840e17be8f0d6e90ab6807828c7,ec375850cc8dd9f34f98be4fd8657576,2,,"Recebi o produto ontem. Como se trata de um ventilador de teto comercial e pelo alto preço, imaginei que no mínimo as hélices eram de aço,mas não, são de plástico.",2017-06-29 00:00:00,2017-06-30 10:56:13,Negative,Produto
+970d34a38415ebf10c16a768f2fb8e00,b19f842d0b61315ace1d5428f07f7b98,5,,"Entrega rápida e produto certinho. 
+Obrigada!",2017-12-22 00:00:00,2017-12-22 19:56:09,Positive,Entrega
+710c9991607bd6f85365c1ada5515705,88cd8bb48fb54b0e7a42902d1383f847,3,,gosto muito de comprar pela praticidade e fidelidade do cartão com desconto,2017-09-16 00:00:00,2017-09-19 15:22:08,Neutral,Praticidade
+172f7b6d686d828fde80e96705961576,03ba490d83feaba677aede829ff79db1,3,Meu produto,"Bom dia, meu nome é Ana Paula Amancio, e ainda não recebi meu produto,. Peço que me dê uma posição , pois já faz muito tempo que comprei. Sei que devido a greve dos caminhoneiros tudo estava parado.",2018-05-31 00:00:00,2018-06-07 12:14:03,Neutral,Entrega
+05aad87920679fc70544a2644c3aa7da,c833391c20c67e486071538365c1edae,1,,estou esperando aminha mangueira e não chegou ainda já passou do prazo que foiii estipulado pela loja a muito tempo e uma bosta não chegou ainda minha mangueira ,2017-12-10 00:00:00,2017-12-10 06:17:06,Negative,Entrega
+b338d71362b0befeea1fea45df5b0c55,37c647851a4d30342bc4dd9ec8c95861,1,Não recebi retorno,"Estou aguardando uma luminária que não chegou, só veio uma na caixa que recebi, só veio uma luminária dentro.
+Não obtive retorno sobre a minha reclamação.",2018-07-12 00:00:00,2018-07-16 13:06:07,Negative,Entrega
+f142abf096ae70fa061c66fe2d36786b,158bd22d56a1fc1a765a710089e1d47d,1,,Meu produto não chegou.,2018-03-09 00:00:00,2018-03-10 12:54:36,Negative,Entrega
+afa641e84c205132c9951a3276aa8c81,1fb42df5f777c1b9bf5790d888e15075,5,,Produto entregue conforme informado e entrega feita antes do prazo dado. Parabéns!,2018-07-03 00:00:00,2018-07-06 00:32:22,Positive,Entrega
+a9a569ae5ab1238db904c9d24a35f4a8,f062eadab4f6382208fe17ca7fbaaec3,2,,"Comprei dois produtos no mesmo dia, de 2 fornecedores ( lojas) diferentes. A Saraiva me entregou antes do prazo, a targaryen não compriu o prazo para entrega que era dia 01.06!
+Ainda estou aguardando!",2018-06-03 00:00:00,2018-06-03 14:25:41,Negative,Entrega
+6eac482b6d94e84a60e0e67bdfd878e4,27e4b7566f5f9244634481ca9b048a2f,4,,Boa loja terceirizada,2018-03-27 00:00:00,2018-03-27 23:57:52,Positive,Praise
+49acd0d942a2e5784b7e19cfe3f80b3b,1b68a09aef174135ac2b4a138c3a1eda,5,Tranquilo,Sem problemas.,2018-06-21 00:00:00,2018-06-21 20:45:43,Positive,Praise
+21dff7ef6bdf39c8589e5e70299c6cd2,32b72e8b9ce039ddb7a5d884d7b4d30b,3,,Produto Bom! Esperava uma qualidade um pouco melhor!,2018-06-19 00:00:00,2018-06-20 18:51:33,Neutral,Quality
+6e87a0996f0e3e50f5d20f03cdd848a8,61478fcfdfbc524f57df31651d8f38c9,4,Recomendo,"Houve um problema de comunicação entre os e-mail enviados e s/ a entrega em separado sem aviso. mas no final recebi tudo certo e no prazo. Assim sendo, recomendo e compraria novamente",2018-06-30 00:00:00,2018-07-05 10:51:32,Positive,Communication
+6af036c91a88bfbd8c176847de086373,deaabbbc09508c827e439c9bf68e12a0,5,,"Recebi a cortina, está como pedi, mas ainda não instalei.",2017-12-21 00:00:00,2017-12-22 16:08:18,Positive,Neutral
+0816ed9e2dfbf75dbede67066bd91bee,db5e341b9a765a33fd41da0b3f0944dc,5,,ótimo produto,2018-02-23 00:00:00,2018-02-26 11:11:11,Positive,Praise
+6517c693181694c01e681b2cdd960d0c,15735c67370744a57eb8978014aead04,5,,O produto chegou no prazo e bem embalado,2017-06-21 00:00:00,2017-06-22 11:52:28,Positive,Praise
+629f1853595204936023b2acc024c489,8d812dbf931bbd85b3b5b528b75ef9bb,4,,Ótimo produto entrega rápida ,2017-07-19 00:00:00,2017-07-23 14:45:30,Positive,Praise
+1e972e14bb9d496fef92eddd3dce4cef,b2ac7b0754b724547abf07a172a45bf4,2,Não chegou ,Eu pedi dois kit e só chegou apenas um o outro não chegou ,2018-08-16 00:00:00,2018-08-16 12:47:29,Negative,Issue
+c317756f51194c1d5f86849393aee0ab,ad3a34aa245c0c0a12989188dfa354e0,4,,"Estou cada vez menos comprando na lannister após estas parcerias com outras lojas, conhecido como marketplace, pois os prazos de entrega são muito maiores do que a lannister trabalha.",2017-05-20 00:00:00,2017-05-23 07:25:50,Positive,Marketplace
+f852af75257e76a398630e896c3a1d56,5e53ec687d157b73f86dba72cbb74056,5,,Produto chegou antes do prometido . ,2018-03-21 00:00:00,2018-03-22 20:34:58,Positive,Entrega
+93058d6f2eb8fcf4174efcf87a42b2db,19c46428bc856e23d310e466a26e88b1,1,Meu produto não foi entre,Meu produto não foi entregue ,2018-06-09 00:00:00,2018-06-11 11:52:47,Negative,Entrega
+950af9a6d946bff12cd8ba924123ae16,67209bfa3f0c84a965b585ea6ed3ff8e,4,,o produto não foi recebido ainda por falta minha.,2018-01-31 00:00:00,2018-02-01 23:10:11,Positive,Entrega
+ef779671258fddf10292f4b5b866cc95,9d80c772b0c65884e80514abb626b94d,5,,Comprei na quinta e chegou na segunda,2018-01-09 00:00:00,2018-01-09 20:26:49,Positive,Entrega
+7919a09e64827c65cdcd4f6d99e7eb2e,aac66aa37e3c8d0fcc9571062fabb261,3,,"O produto não é de boa qualidade os blocos não se encaixam direito e qualquer movimento que faz eles já desfazem tudo o que foi montado. 
+
+Uma pena estava esperando por algo melhor. ",2017-10-18 00:00:00,2017-10-21 04:22:32,Neutral,Qualidade
+3a95672ce88206b935ef1aa805077646,91fcd0f8ef7c38a54003f5f4a236dd0c,1,,"Comprei uma cinta e enviaram uma touca, solicito a devolução ",2018-05-22 00:00:00,2018-05-23 01:19:44,Negative,Entrega
+5e8cf40b4400760c62e1a3e99683c0c9,013b811ba81339b7634ab5231c547e6a,4,,Bom produto ,2017-11-02 00:00:00,2017-11-03 18:27:12,Positive,Produto
+5236a5d67c8ccc1f58d8e6f79635cb8e,5f88cd646a937d40a9514fb0e587269d,4,,Comprei o produto no sábado a tarde e recebi na terça de manhã. ,2017-09-20 00:00:00,2017-09-25 11:19:22,Positive,Entrega
+7a0ee94e699a7dcd25b2e982c92bc16b,011fcb4fabb3e142579ad63472b11227,2,,"Dor de cabeça para pegar o produto.pos a transportadora repassou para os Correios .e não tenho o protocolo dos correios para saber aond e estar.em que local eu teria de retirar
+
+",2018-03-09 00:00:00,2018-03-12 17:37:40,Negative,Entrega
+339f88c58d7eb8a041c8a33afdca899f,a61a5c36b1749690eb8fd91ea1b0ada4,1,,"Recebi e não funciona solicitei a troca ou devolução, vamos aguardar....",2017-07-01 00:00:00,2017-07-02 02:57:17,Negative,Funcionamento
+a0137474494984c43bf0a37a5d1b9a9e,ec47f6d453c95a0bfc244df7bf0262b8,5,,Recomendo o vendedor a todos.Classe A,2018-06-06 00:00:00,2018-06-07 00:49:36,Positive,Recomendation
+bcf537c079d52558d8dabd13ebb4adf8,6f0e01ac8a1a17a76326cb043d90412a,1,,o produto veio trocado e não me deram retorno.,2017-10-11 00:00:00,2017-10-13 12:08:38,Negative,Return
+3c2c34ee47b8524d1f5666f0fde33df8,84fb4cece2ca6c0f9d40c92a25e95a8a,5,,ele é ótimo recomendo,2017-04-13 00:00:00,2017-06-16 21:42:24,Positive,Recomendation
+6c5bb0a3fa54086f949d65e55253e6c8,a87a5ed1e5a7211124791f4ee820ddfe,5,,O pedido veio em tempo recorde!,2017-12-01 00:00:00,2017-12-04 17:10:59,Positive,Delivery
+b24ef0286bc76d321c40c9aedd80477a,6b99adce753cfb426a4f523b7b023185,5,,Ótimo produto estou satisfeito,2017-08-23 00:00:00,2017-08-23 23:40:34,Positive,Satisfaction
+18debce9cbe8217978c9c7ba8f5d826e,39a14db0962dfaf89800218567a80c1f,1,,O prazo de entrega já se passou e ainda não recebi o produto ,2017-08-10 00:00:00,2017-08-10 09:02:51,Negative,Delay
+a7c609ba8760ea2235d4bd61a0f4f7d5,9dbf98463571bd46e501a18aa7c2899a,1,,ótimo e recomendo nota oito e meio.,2017-12-30 00:00:00,2018-01-09 03:37:42,Negative,Recomendation
+9723dca01a412fba9e60b588d55e5f7c,4de4b5399589ac552a438c88653fa27b,5,,"Bom atendimento.
+Gostei especialmente de ser notificado sobre o acompanhamento do itinerário do produto até a entrega. Isto dá um senso de segurança.",2017-06-01 00:00:00,2017-06-03 01:47:23,Positive,Service
+f2606d8862f13f32422ba4eecbfcb2e3,d8b8d06e649832819245aebd5d4dd9be,4,,"Recebi certinho,recomendaria...",2018-02-04 00:00:00,2018-02-06 20:41:24,Positive,Satisfaction
+a8356bf01ae6be19d520be1aba4df944,390f7b0eca6e233bfe1584c54f97c39e,5,,"adorei a minha adquisição,recomento a loja.",2017-05-30 00:00:00,2017-06-08 10:37:59,Positive,Recomendation
+05a156b6eb9d7ae73f0338e1474764af,cd25a7c65029c84ae2f9ff0e4b968d0e,5,,Produto de qualidade e entrega antes do prazo,2017-11-15 00:00:00,2017-11-17 21:45:46,Positive,Qualidade
+59931642ea77709dbf7398e3303f1f8d,c26f9883d70cd30a8ed31f950604f053,5,Material excelente,Produto muito bom e a entrega super rapida,2018-07-14 00:00:00,2018-07-14 23:29:26,Positive,Entrega
+3b6d18276372aca43674dc895c76bf71,a44945cc37c23d95b5415ad68e8beaf1,1,,deveria ter um certo tipo de cuidados com as emtregas e saber se receb i ou nao,2018-03-25 00:00:00,2018-04-02 21:25:12,Negative,Cuidado
+9bbd192dcab4e6c835123ad3c71d0f20,d0269d8e6e340202e519f59cefeb094d,2,,"Não recebi meu produto. Não posso avaliar.
+",2017-09-30 00:00:00,2017-10-03 20:41:09,Negative,Perda
+c9fc551e49e20152032511a1e1f50377,6d49ef945903365b72a86294b54b948d,5,super recomendado,"O produto foi entregue em perfeito estado e em tempo récord, muito antes do tempo estipulado.",2018-08-25 00:00:00,2018-08-28 16:10:02,Positive,Entrega
+cab94b2b92fe84fc842095bdf1451904,1857e77a4bad8abb2db929f107430663,5,,"Produto entregue conforme anunciado, inclusive com as conexões e válvulas. Até um rolo de fita veda rosca veio junto com a conexões. Super recomendo.",2017-09-10 00:00:00,2017-09-11 11:47:30,Positive,Satisfação
+5c183d0223853ffc2559febb4ddbbcac,6c89c0053620abe3d5d6a403c0dad5e7,5,,"Apesar da demora dos correios,adoro comprar nas lojas lannister ",2018-01-04 00:00:00,2018-01-05 16:49:01,Positive,Demora
+ae9d127bdb362166a65edc00feceea3f,c07afe1eb3c803b21074cff6735d7c26,3,,"So nao gostamos do tamanho,mas reconhecemos o nosso erro em nao reparar o tamanho na descricao do produto.",2017-10-14 00:00:00,2017-10-15 12:17:06,Neutral,Tamanho
+0ad8630853345945538840bbfeca0c5b,9b41629ccbc3ae4be489cb815f3653f5,5,,Empresa maravilhosa!!!! Entrega efetuada muito antes do prazo!! Muito obg!!! Muito feliz por mais um sonho realizado! !!,2017-06-09 00:00:00,2017-06-10 00:22:27,Positive,Satisfação
+0bf1c76bd9c7b579f305eb85bf683bc4,d9051ab12fdf0e2a51a56872d74e91d2,1,,Não veio o produto certo,2017-05-03 00:00:00,2017-05-06 01:06:11,Negative,Erro
+815055a9f8c0b51d3012edd643f5db19,90407fc87b8430d3031e48be0d8ddd2b,5,,"O lustre é muito bonito, bem acabado, pintura delicada. Eu recomendo!",2018-03-07 00:00:00,2018-03-08 12:56:30,Positive,Design
+462684e14dee3e57d18b2286be6b6437,6be1646fccbb69d34b22da3b1807d51d,5,,Melhor do que imaginei... Grande e com um designer muito sofisticado ,2017-09-19 00:00:00,2017-09-22 01:35:36,Positive,Design
+8fbe9aac661c168d64b2651548ef89a8,67642a6b87ab5c8cdfffd5b81da8a501,4,,"A mochila é linda e de material de ótima qualidade, meu filho amou",2017-11-28 00:00:00,2017-12-02 11:35:31,Positive,Quality
+560b58f6af56fb1b528400c77c1c8e2e,61bed2065e5b6ac35f5c04d33bf9d320,5,Ótimo produto,"Gostei de todo material entregue com ótimo acabamento e o bocal com instruções de uso bem Clara, obrigado.",2018-07-27 00:00:00,2018-07-29 11:13:16,Positive,Quality
+cc34ff2b34f5ff3a75b828ee22ccd209,19d3484384a0e1eef23357b8c193bd86,1,,"Não gostei da loja, primeira compra e não entregaram o meu produto.",2017-11-25 00:00:00,2017-11-25 04:56:10,Negative,Delivery
+a277415050a28b26c4e345774221d730,36da86192d48458dcb75f9f2bf4f249a,1,produto ruim.,Produto ruim pelo preço cobrado.,2018-08-10 00:00:00,2018-08-19 21:25:53,Negative,Price
+6c3c9ada6c8e944efcbfaf633e003248,99d4cf1fbaf4104549feed3c138f63f7,3,,"Gostei do produto, embora espera outra que seria de outra forma, a bíblia que comprei veio sem os títulos de cada capitulo.
+",2018-02-09 00:00:00,2018-02-12 10:38:48,Neutral,Expectation
+b12ecc5278a6196182f5c4ffe1a4973e,c8437ae2370954848655235ebb274b59,2,Produto inferior,"Produto inferior ao esperado. O mesmo foi comprado em mente a se obter o original do Google, não uma replica mal feita. 
+
+Sem mais
+
+Luis Fernando Brandao",2018-08-11 00:00:00,2018-08-14 10:57:46,Negative,Authenticity
+917ffbd968e6089e3ec44f3b00d9acb8,52a0c9afd6d3a9c61af74ea1149c494e,5,,"Comprei o produto apesar de não ter nenhuma avaliação.....fiquei com receio mas.....parece mto bom.....
+Já usei.....é fantástico pela praticidade.....leveza. 
+Já encomendei outra.....
+Recomendo
+",2018-07-28 00:00:00,2018-07-28 22:42:32,Positive,Quality
+2d125f19609179b95782d57271caa88d,bded443ac67a4c815ca74ea219ad30e7,1,,"Recebi o produto errado,pedi gotas e veio comprimido",2018-06-02 00:00:00,2018-06-04 11:02:14,Negative,Error
+3e163cd4ceaae69375cc54e9aef38547,c56db498f3d3ce91df4715ff0420c0e3,3,,Gostei da entrega no prazo,2017-10-05 00:00:00,2017-10-09 10:16:16,Neutral,Entrega
+ded69201cf6851bf7963986369a5963a,cef6f460d918590e4b8304c2890f58f0,5,,SUPER RECOMENDO!,2018-01-19 00:00:00,2018-01-20 10:54:01,Positive,Recomendação
+38bcaf95057f842c3b64408733eaab1b,ca36cc19c0a413c8f724ae07323cd2cc,3,,Só recebi um produto. Consta que já recebi os dois. Não recebi a sapateira. ,2018-04-28 00:00:00,2018-04-29 01:11:49,Neutral,Perda
+1163320b6754899045bd9079f8e0ce3b,639d641103a2eb32e871e36bf3df366b,5,,"Produto veio em otimo estado, tudo certo",2017-05-25 00:00:00,2017-05-26 01:39:22,Positive,Satisfação
+f89aa0dd2711a44be8939b544da9df5a,037f4f91c8f5cd2a6ddd52a63d97fdcc,5,Excelente,"Ainda não instalei, vamos ver o acabamento é muito bom!",2018-07-24 00:00:00,2018-07-26 16:51:14,Positive,Qualidade
+eb445c9b3276a27d55c987e2c5511735,649af2abdcd7f8f609dc36ee5d249a2f,5,,Recomendo!!,2017-06-11 00:00:00,2017-06-11 15:43:36,Positive,Recomendação
+ff48fb2152afb5eb0d8e0ffe7261fe06,9b26ae9a477137076f8b0e8bec71fed9,1,,"Fiz o meu pedido e já venceu o prazo de entrega, e até agora não recebi o meu produto. Péssimo...não recomendo! Somente transtorno!",2018-04-25 00:00:00,2018-04-25 13:36:51,Negative,Demora
+2e708b2a717a66f5a449f1fe68c1ae6e,bdb52fcc684d212ff85ba88d4acc3b7b,5,Excelente,Chegou muito antes do prazo!,2018-08-05 00:00:00,2018-08-06 17:34:27,Positive,Entrega
+243020d6026a15eb3eb4c308426bd5a7,b756c448e0699de0783e5e0164f553ba,4,,Tudo ok com a entrega e com qualidade do produto também,2018-08-17 00:00:00,2018-08-18 11:02:31,Positive,Satisfação
+adf2fe8cbb936cf9d3764d318feda46a,6a0b591f69623b1974c40cda6c026a0f,5,,"Americas produtos de ótima qualidade, obrigado!",2017-06-04 00:00:00,2017-06-05 03:38:01,Positive,Qualidade
+19758ffebdb563f21d67fd85a300610c,7b1628af9aa95c57c63665fb81cced3b,5,,obrigado pela entrega antes da data prevista ,2018-02-15 00:00:00,2018-02-16 14:19:16,Positive,Entrega
+081bc3c0140900bafa1ec75ae27a2a24,d84b3fdfbb838b26178304662ff635e1,5,,Recebi em 5 dias e achei a cortina bem bonita. Recomendo. ,2017-02-11 00:00:00,2017-02-12 13:25:16,Positive,Qualidade
+bc869991a9188af673480c222cad8987,3005c05dbcb19ff903a28b5d654bb1cf,5,,"Entregue antes do prazo prometido, muito bom! Parabéns ",2017-02-03 00:00:00,2017-02-04 12:47:15,Positive,Entrega
+68d7d2b633da03796252c46eca63a85f,91917ed8f3cff7119b635ee161fc926c,4,,Tudo OK. Indicaria para amigas.,2017-09-05 00:00:00,2017-09-11 13:50:36,Positive,Satisfação
+81d10fcd7806dbadc56109cb7cfaa105,062682155c454b125c630e1deebff4ea,1,Negativo,"O produto realmente foi entregue no prazo, entretanto chegou todo quebrado creio que por causa do acondicionamento",2018-05-03 00:00:00,2018-05-07 12:36:29,Negative,Danos
+bac39a30c27fd42d267953f5d9ce4948,18de001c224789d86e9b702f0c0dde74,5,,Excelente. Entrega dentro do prazo. Produto muito bem embalado.,2018-07-29 00:00:00,2018-07-31 18:31:42,Positive,Entrega
+746623ce377887caf3985e6c4ce7ec75,de29736b0c955c213b7ba952d5f3b9ec,4,,Muito bom recomendo!!,2018-04-20 00:00:00,2018-04-23 20:59:00,Positive,Satisfação
+1db5599da2401f8c1eba327d8b400e36,293f88e33dd760720e689b394b3fadcb,5,,"Tudo perfeito
+",2017-11-28 00:00:00,2017-11-28 20:33:19,Positive,Satisfação
+73fbbf60aac9327a32a54de246f78525,e9a85f45594b8912672374e10d99f1a7,1,,"Achei o material muito ruim,e caro",2018-01-04 00:00:00,2018-01-07 17:48:56,Negative,Qualidade
+da40dfc77067cb3ca317ee3d9f628b13,37a7476e58da10721b5e55ba4be6807d,5,,"Obrigada, vcs são 10!",2017-12-13 00:00:00,2017-12-14 11:32:20,Positive,Agradecimento
+571531e38f63aac4f7eb6d483c0f25b6,ba7da6649755130f12897371beb31272,4,Recomendo,Chegou bem antes do prazo. ,2018-08-29 00:00:00,2018-08-30 14:02:46,Positive,Prazo
+9217030bbb1b818336a6984c954d17ae,d9956b0805e324db3f2a546ef216c10b,5,,"Produto chegou bem antes do prazo, gostei muito.",2017-10-19 00:00:00,2017-10-19 15:30:09,Positive,Prazo
+5b7c444fce666c0e1b9ab26805b0b2d7,294b7da16c27e408f2137e10de0d9495,1,,"Falta o serum da Vichy, eu ainda não recebi",2018-01-30 00:00:00,2018-02-02 15:08:15,Negative,Entrega
+93890652ce6a960cb95ae5de770c7b22,63e6167831e2896f74d9227af41b1431,4,,"Eu comprei das lojas lannister mas veio na embalagem do mercado livre, o que me deixou muito desconfortável.",2018-08-08 00:00:00,2018-08-10 02:55:45,Positive,Embalagem
+e5ed97ed48e1884fafa20d5e842045c5,62bb0ef3edb4e30a1481daa8f0e91f3f,5,Satisfeito,Compra rápida e fácil. ,2018-05-08 00:00:00,2018-05-10 18:54:06,Positive,Compra
+72b8bea2f21ab307cf15664f8f294b6d,54a51314febd38a9bfb89a9f49006289,5,Maravilhada,"Recomendo sempre o site da baratheon, pois sempre que compro são entregues dentro do prazo, o site mais rápido. Valor sempre em melhor condições. Atendimento ao cliente satisfatório!!",2018-08-10 00:00:00,2018-08-12 17:42:14,Positive,Recomendação
+45f9217def0e35d1a29e6262fc3608d9,3b70c696a802c8faa368856e6d6309e3,4,Mochila da patrulha canin,"Ótimo custo benefício, recomendo é a entrega foi de troca do prazo.
+",2018-07-21 00:00:00,2018-07-24 22:04:15,Positive,Entrega
+22e955fd9bd909bca37be2bda7042dc3,96ed110f6c91b349ff7ab376c8fa9400,3,,"Gostei, porém agora tenho que buscar nos correios.",2017-07-04 00:00:00,2017-07-05 05:08:46,Neutral,Entrega
+0c3b0f230a6f243a0f72827503025486,cface3d9f0cffca04d1a90e042db06a3,5,Adorei o Relógio! ,"O relógio é lindo e tem várias funções. Só acho que ele tá mais pra feminino do quê masculino pois é bem pequeno; pra mim que sou mulher e tenho o pulso bem fino, ficou ótimo. Adorei! 
+Entrega Rápida",2018-05-26 00:00:00,2018-05-29 23:38:50,Positive,Produto
+a987651be97f0f7d1c27b9c65c20e9bb,17819d04603c3b79c2865e8a4d24a7ab,5,,Ótimo produto! Entrega no prazo! Excelente!,2017-08-10 00:00:00,2017-08-11 02:08:26,Positive,Entrega
+3079f0c3d656a9f389e581f5821b8226,b523ce1995c46d7ad970da56cbf867e1,2,Veio outro produto,Comprei uma pelícola do Moto Z2 Play e veio do Asus ZenFone 4 Selfie. Os tamanhos de tela são diferentes. Sacanagem.,2018-08-07 00:00:00,2018-08-10 11:15:03,Negative,Incompatibilidade
+bd8efa95b09ab20516fa4aeddb790a4b,bf2c047d037b7ff9d4a0032cf32c06c7,5,,PRODUTO ENTREGUE ANTES DO PRAZO. SUPER RECOMENDO. ,2018-04-28 00:00:00,2018-04-28 21:22:26,Positive,Entrega Rápida
+8c0f6084c7dcb39c2cc9aef9ecdd2292,de73bf52fe9c690e54d761233b780398,5,,Muito bom o produto,2018-07-22 00:00:00,2018-07-24 23:27:16,Positive,Produto
+7f3bdb463adfdd5dd7f370de27fb3a8b,3927d50ce663f7648ed0ca807740c6fe,5,Super recomendo,Ótima qualidade e chegou antes do previsto.,2018-05-15 00:00:00,2018-05-16 11:20:32,Positive,Qualidade
+05a03fade0fd026f6c60eaf6fdf4e9c6,9036c3ce0a28353732668a2822a0a1c8,5,10,O produto chegou antes do prazo determinado,2018-06-20 00:00:00,2018-06-23 08:26:38,Positive,Entrega
+37e59505efe0017f771f7932eea8fa21,2ed2bc9ea8f27ee7a45a3434b042272d,5,,Ótimo produto é foi entregue antes do prazo.,2018-03-24 00:00:00,2018-03-25 10:19:44,Positive,Produto
+043ea4099fdd226b8c8c9357b9a29c91,0b2ee90d3a8923635f74af64e78d2335,5,MT bom,Chegou no prazo tudo certinho ,2018-06-27 00:00:00,2018-06-28 15:09:17,Positive,Entrega
+e242683494b12963102e54791bf922f7,514b4450547a198b2000fe570c522277,1,,"Compro no shopping a anos, nunca atrasaram um pedido muito pelo contrário sempre chega antes do prazo.dessa vez não chegou até agora",2017-12-31 00:00:00,2017-12-31 12:47:38,Negative,Atraso
+5f9efd6e49fb85bebd23c2a2a933ef14,439afa2b3126bff920c9e34798c5d148,5,,"A descrição do produto está muito confuso....SEGUE DETALHAMENTO......
+aíses Europeus Controle De Ipod Traseiro, Pode Carregar O Ipod/Iphone Rca Câmera De Visão Traseira De Entrada Relógio Em Tempo Re",2017-11-29 00:00:00,2017-11-30 01:10:24,Positive,Descrição
+7f66923980e20f3430d2a91130bfbd8e,06c28b87569a91a7c96e7f62e828827b,5,,"Muito bom a entrega, recebemos em 3dias após faturamento.",2017-07-29 00:00:00,2017-08-01 00:31:03,Positive,Entrega
+c746313ec2420df059ef5a0c1edf727e,f28357a486107b748dfedd0fb138ca55,5,excelente,"A loja cumpriu com a entrega no prazo e sem avaria, recomendo a loja pra os demais que queiram compra de forma segura.",2018-04-25 00:00:00,2018-04-27 14:01:49,Positive,Entrega
+d19077b8280ccd4c16d65f07bd5762ab,e49a75711850aedf4206b050286373a1,4,,"algumas pessoas ja reclamaram dessa loja,eles dizem que tive foi sorte..",2017-11-01 00:00:00,2017-11-05 11:01:13,Positive,Desconfiança
+44dba35181b574d4779194f1c8e43e20,5b90b7cd9f630bcd19a1c11018344276,1,,Atraso na entrega.,2018-03-21 00:00:00,2018-03-21 14:14:06,Negative,Atraso
+eb13307f44dfb94ca1f75368dc52d0c3,6060aa9779c52c46a9a791c79dcc4423,5,,"Recebido no prazo e em bom estado, ótima compra!",2017-04-01 00:00:00,2017-04-04 14:39:25,Positive,Satisfação
+f30482f0795f129be4f6587358f9a547,c711de196a80086f6a5e179979fa4557,1,,"Realizei uma compra na loja toca dos peixes, porém me enviaram o produto diferente. Muito insatisfeita as lojas parceiras da lannister. Espero o mais breve o código para devolução do produto.",2018-02-01 00:00:00,2018-02-10 01:47:44,Negative,Erro
+50586d8ce2b08801cd0f3a6798865765,e3653c411aa1ac28f740e417e9a997bf,5,,Produto entregue dentro do prazo ,2018-02-11 00:00:00,2018-02-12 11:20:08,Positive,Prazo
+ef5a41c50217f8e2b9296db3ba78f11e,8220769da5e88eb4288d26cc8f694b41,1,,Recebi o porta controles com o mdf danificado,2017-02-15 00:00:00,2017-02-16 11:41:24,Negative,Danificado
+81f32ecf23d8a7ac6d0f0426c39552e6,92460f9c0d34e466aef5b66f5c2ab91a,5,,produto chegou dentro do prazo e veio como descrito no site. E por enquanto está funcionando conforme o esperado,2017-04-18 00:00:00,2017-04-19 19:11:47,Positive,Satisfação
+ec2a789a7b47bf173d5aba7fcb3a10f8,16547d000ee8f177f45827613e2a17f3,1,,Terrível! Venderam algo que ainda não tinham em estoque com a promessa de entregar! Falta de respeito com o consumidor. E o pior: não posso cancelar a compra! Absurdo!,2017-04-15 00:00:00,2017-04-17 11:23:40,Negative,Estoque
+c509f8b367ee5227700c29fcc76a097a,ea974c111a2a711f43305d2968ffa86e,5,,"Recebi dentro do prazo estabelecido, produtos entregues em perfeito estado",2018-03-04 00:00:00,2018-03-06 10:10:08,Positive,Entrega
+3546fd00cf5d6ab5e204d7464dbc151a,2f9892eb8df4a437d90cc5b1486f3b02,5,,"Recebi dentro do prazo,entrega rápida gostei muito ",2017-08-11 00:00:00,2017-08-12 00:25:05,Positive,entrega
+ac595bb363215e09748fe2527d430847,971255ac71ca5ab5eccc94b177e081c5,5,Excelente,"Entregue antes do prazo, com qualidade e como especificado na publicação.
+Recomendo.",2018-05-15 00:00:00,2018-05-16 10:54:40,Positive,qualidade
+82937197416c19ac1e0f64aca8529fb6,d1f7b8ef7a59b18de8df95b7b8073a5f,5,,Produto maravilho.,2018-01-09 00:00:00,2018-01-10 11:46:07,Positive,produto
+26839d47bda6ac4b387a7dc49e781fa2,4fe46529fed4601ccb07ba71cc357567,5,Exelente,"
+Boa
+Demais
+A entrega
+",2018-07-31 00:00:00,2018-07-31 19:53:22,Positive,entrega
+92f33c4c6c18a4374da1f766ebd3a16c,3bbfc6cfb06ece2a3da05e9106aba42f,5,,"como sempre, ótima compra!produto de qualidade e dentro do prazo ...Perfeito!",2017-07-15 00:00:00,2017-07-16 23:45:01,Positive,qualidade
+335fbaf4a9ca64a3f981b11d0d36a46a,693c6ae1a1ab759aae8dd08ff9eff189,5,otimo,Neste atendimento foi tudo perfeito.,2018-06-13 00:00:00,2018-06-18 19:27:01,Positive,atendimento
+4fd75e3e1d8f3e33dc48d284e9209332,9315e7a2e69ca1a49b3ba3c6e908ba2b,1,,"O CARTUCHO QUE ME ENVIARAM NÃO É ORIGINAL, E A IMPRESSORA NÃO ESTÁ ACEITANDO O PRODUTO.
+QUERO MEU DINHEIRO DE VOLTA.",2018-02-23 00:00:00,2018-02-26 17:44:11,Negative,produto
+19598cd09f0f4013b84e4cba52f89576,6966b21d5a0ca10f795dc14508c1b7bf,2,,Meu produto ainda não foi entregue. Data prevista 21/03. ,2018-03-23 00:00:00,2018-03-27 16:28:03,Negative,entrega
+1f715bc87c4b6e213ca4c21d11d2cf4a,f3b96845efd71daecf6b331fb3a9f537,5,,Eu recomendo..,2017-12-10 00:00:00,2017-12-10 16:12:27,Positive,recomendação
+6c0a3719015e091b90882e071fb126d4,742cbcd370fd2e637bf3f2570ac5ed2a,4,Sim,Acho que não recebi por causa da greve dos caminhoneiros. ,2018-06-01 00:00:00,2018-06-05 14:15:56,Positive,entrega
+a82da1d9569f8598d6c9262dafced03d,8f66a47ac4f65f26320f96aaf8d944b7,5,,"Adorei o produto 
+Igual ao anúncio 
+Estou mto satisfeita !",2017-06-23 00:00:00,2017-06-23 23:19:43,Positive,Satisfação
+c1e6227b890539ae485aa19cb08b5583,dad4cbac8f3bc660ef43f4b4d75260c8,4,,"Gostei, muito, voltarei a comprar novamente",2017-03-31 00:00:00,2017-04-03 12:46:06,Positive,Satisfação
+823a655d2de65a9289bdcc5c071aa91c,611ef72664b4aee2a96a05d91c92ae1d,5,,Exatamente como comprei !!!,2018-03-27 00:00:00,2018-04-04 17:49:51,Positive,Conformidade
+699d654136a9ad7bb642cf4c71293f03,c73f0fc8ad02cddf8637371612f5bac3,3,,Aguardando a outra unidade q adquiri e paguei. ,2017-12-12 00:00:00,2017-12-13 00:44:55,Neutral,Entrega
+696a80628f16220233a31cab1ce3ef30,1be187af7e77d6ee0671be02c229b679,2,,Linda.entrega rápida... parabéns,2018-06-15 00:00:00,2018-06-16 00:35:17,Negative,Entrega
+3e8ec20f100a480edc669cb4d485c5ef,3689c2503baba1c0879d94cdbe6d6d60,4,,"Produto chegou antes do prazo de entrega, e o notebook é bem bonito.",2017-09-07 00:00:00,2017-10-20 15:40:50,Positive,Entrega
+78e3f38becc4647aa0a94dbe469b3671,cb110387675cb9e3354ff5fc1b25346f,5,,Produto Top!!,2018-04-13 00:00:00,2018-04-15 12:50:03,Positive,Produto
+84c0304f2773ffd73b3f11b38121cd44,da3ecfa6e09fbd397cd3ba07a6859031,5,,Bom atendimento ,2018-04-20 00:00:00,2018-04-23 00:19:05,Positive,Atendimento
+ba037f6e5bcdc293aaf7ebf167d3c853,f4f72cbdd627c62c098af2a02c335f37,2,,Nós compramos 5 pufs mas só foram entregues 4,2017-09-14 00:00:00,2017-09-20 17:25:35,Negative,Problema
+547a3a6d21d6af57194676fdd8ce92e7,96abd5bcf3e5ccbf3552e0d32ddcf143,5,,Entrega bem ágil,2017-06-08 00:00:00,2017-06-09 18:33:31,Positive,Entrega
+8855c8831f3c61d526cd4756612adb5c,b0dd307838694a75cf71bf19c41a98cb,3,,"Este produto foi entregue correto, mas ainda não avalie sobre sua funcionalidade.",2017-08-05 00:00:00,2017-08-08 03:52:19,Neutral,Funcionalidade
+472a5cceb0c2a9519e44f45b6c9704b9,0a32c98faaa09357e357a60d02704a3c,5,,muito bom. prpduto de qualidade. prazo correto.preco justo..adorei..Obrigada.,2017-12-21 00:00:00,2017-12-21 17:20:27,Positive,Qualidade
+974083ef01734807839d40f9bf27d52e,1dfbde97fe9eccbac2db9ab2f3d45a9b,3,,Não veio com garantia e na discrição falava que vinha com 12 meses ,2017-12-17 00:00:00,2017-12-20 03:40:29,Neutral,Garantia
+7123410df1071d51fdcc125bbba048d2,098899a1fca44446ebcd6eb00297d33b,5,,tudo muito bom,2017-07-20 00:00:00,2017-07-21 14:14:04,Positive,Satisfação
+08528f70f579f0c830189efc523d2182,53c71d3953507c6239ff73917ed358c9,1,Produto errado,"Entrega do produto diferente do solicitado
+Aguardo orientação para a troca",2018-08-03 00:00:00,2018-08-06 00:09:52,Negative,Entrega
+fdb6e93e4f63d67781d8f39cbf281205,961f2f24951560987b91c89816b10cae,1,,"O produto chegou mais ou menos em dois meses. Gostei do produto, mas estava precisando logo e demorou demais.
+Não recomendo porque demora muito pra chegar. A loja precisa ter mais responsabilidade.",2018-04-05 00:00:00,2018-04-06 17:16:17,Negative,Demora
+371a37ca26fc269601f5c60ba88f9535,6c5d1e03493316b72304f07834a03325,1,Não entregou no tempo .,Sem pontualidade não da satisfação ao cliente.,2018-07-13 00:00:00,2018-07-13 17:20:43,Negative,Pontualidade
+698491709f60fe4155b86134b7456e50,dadc23575c27fa7a66ce0310807865ba,1,nao entregue,produto nao entregue !,2018-06-06 00:00:00,2018-06-06 12:43:40,Negative,Entrega
+cec6854ac1b168b6d3bf9c6b25804437,d486a71c67c351a4aadf0b3bd096a712,5,MT bom,Chegou bem rápido produto de qualidade em relação ao preço,2018-05-19 00:00:00,2018-05-22 14:49:55,Positive,Qualidade
+56cdff4c6edfb32be7475beba83af322,68e662b62c58ff7ef4002836145d6461,5,Excelente entrega!,"A entrega chegou bem antes do prazo estipulado.
+
+Muito obrigada!!",2018-07-08 00:00:00,2018-07-09 01:05:38,Positive,Entrega
+e26cffc522a6acd860440193a01c95f0,c4f4e4d627be7a7e0ca6af0fe3dd08af,5,,Estou satisfeito com a compra. A empresa é séria e respeita o consumidor.,2017-12-12 00:00:00,2017-12-13 11:07:34,Positive,Satisfação
+51f8d7ba9221dc818368c967e4beded3,b48681f5e795989ee7e78953269720e2,5,,Exelente atendimento e entrega antes do prazo. Eu recomendo!,2017-10-03 00:00:00,2017-10-10 23:24:53,Positive,Atendimento
+472da10b174d6d282fca5b924cb544bd,1960bcbcb43dbc59b615f82547e10203,4,,"Costumo receber os itens bem antes do prazo dado pelo site. mas como o Correio anda atrasado, desta vez foi no último dia previsto. ",2017-04-21 00:00:00,2017-04-21 13:59:44,Positive,Entrega
+45ecd42b7ae7beb89693f360a6a1f6b8,5471298c2cafa3ef73e2eee59a5a9f4b,5,,Entrega rápida e sem problemas.,2017-03-22 00:00:00,2017-03-23 01:21:17,Positive,Entrega
+5f4f9f4fbe76b20a992d26c29bcfec2f,27f01bec8fbffea109aa86d4d3364a15,1,,"Boa trade!
+Comprei 2 produtos e o mesmo não foi entregue corretamente. Foi adquirido dois controles desta empresa e dentro da caixa continha somente 1. Preciso que resolvam o problema urgente.",2018-08-14 00:00:00,2018-08-15 18:59:08,Negative,Problema
+6c926abe82d89f7d962772b92f52c3ab,ef45f5b9b9146357bf702bb363b16899,5,,"Lindaaa veio tudo certinho, no prazo, recomendo . ",2017-04-18 00:00:00,2017-04-24 02:52:58,Positive,Satisfação
+a5f727ca0ce25cc8ad0872e3ecbb5e68,84f40c055bf1ed329fcf2f4ec4e9e9df,3,sim,"O Produto não veio na cor escolhida (Estetoscópio Littmann Cardiology IV Burgundy 6153), e sim entregaram um cor vinho...o que faço agora
+presente para o dia dos pai",2018-08-10 00:00:00,2018-08-10 22:48:16,Neutral,Problema
+3d5d98851845847d73603af2d37ae538,83abd54a97c64e537933fcfe2fe1c666,5,,"Produto de ótima qualidade, e chegou dentro do prazo de entrega! Obrigado lojas lannister",2018-02-15 00:00:00,2018-02-16 09:23:32,Positive,Qualidade
+a94df2f50635039e9fc26a0b29ab9c40,4fe68e1b224989d596e61f2fcf892012,5,,O produto chegou no prazo correto. Ainda não coloquei no lugar mas acho que ficará bom.,2018-04-14 00:00:00,2018-04-16 21:04:07,Positive,Entrega
+2763892081827f938864653fe517efee,4adb4da068a3bd12d93a6e1d2deabee2,5,Muito Bom Ta De Parabens,Parabens targaryen,2018-03-09 00:00:00,2018-04-30 17:36:55,Positive,Elogio
+4480200f20bf7347b6869ec8d6d6e973,4fa9bcd761fc05ff16003d340c907acc,5,,Relógio muito bom e foi entregue no prazo,2017-11-18 00:00:00,2017-11-20 18:14:05,Positive,Satisfação
+453f00dd360f142fe31eaf0842fecaeb,c280f5eef3c218fccd7c518b27fe86ff,5,,Entrega rápida. Antes do prazo.,2018-01-11 00:00:00,2018-01-11 20:58:18,Positive,Entrega
+f79e78e91624c1c6b5275b376bf53956,bbca89624572b1532cc19840d3ad81c8,1,,"PRODUTO ENTREGUE VAZANDO DENTRO DA CAIXA NÃO TEM UM CUIDADO SE QUER COM PRODUTO, A ENTREGA FOI ANTES DO PRAZO.",2017-02-18 00:00:00,2017-02-19 05:09:29,Negative,Danificado
+5f4ff7cc6810ffc52a6f3382717af8cd,9eb45b0aa6ff6baf71a20c68414f8089,1,,ATE O MOMENTO O MEU PRODUTO NAO FOI ENTREGUE PECO QUE POR GENTILEZA RESOLVA O ESTORNO DO VALOR OU VALE COMPRA NO VALOR QUE FOI PAGO,2017-08-25 00:00:00,2017-08-25 15:06:45,Negative,Entrega
+34af2f7c4b3ec348698485781c2bf296,082e1d9362de402518ac4c47b4d82dd0,5,,veio como o combinado e entregou antes do tempo. muito bom !,2017-08-12 00:00:00,2017-08-15 11:01:54,Positive,Satisfação
+b24b0f6ba7eeb2d9e6cb990fd5ab4c65,4cfe6efc40f9645ef7b88440a1c64149,5,Avaliação,Comprei um produto pelo site e foi entregue no prazo e em perfeitas condições.,2018-08-12 00:00:00,2018-08-12 23:26:54,Positive,Satisfação
+6e82ea0f61e14dc5525e039bbd14e617,8850fc4abf81a195c5954f60443a230a,5,,"Ótimo produto, com entrega antes do prazo.",2017-05-09 00:00:00,2017-05-14 13:40:53,Positive,Satisfação
+6e0aa1e1ab7c533224d933fe5606d539,8adafb3466daa5395694d3a906ff9d40,3,,"Recebi 5 anilhas, faltou apenas 1 de 3kg",2017-02-15 00:00:00,2017-02-16 15:24:27,Neutral,Falta
+b836639deb411006ee5c7379e46d0659,6c680c441a53c52610b5abd41e2b8ce6,5,,"Produto de ótima qualidade, muito fofinho!",2017-09-02 00:00:00,2017-09-03 02:25:10,Positive,Qualidade
+ec25b17013f463f5f8e09af65e9a1fbc,0e6d9d386c1cd507df2b07bac0e8b4c8,1,,"Não tenho como recomendar a loja, pois ainda não recebi o produto.",2018-02-21 00:00:00,2018-02-21 11:07:57,Negative,Entrega
+cc50502cd8f7504cd0f097c891d979cb,fdcd5bf547fed776194fe9a3b691a324,2,Produto ruim ,"Meu produto veio com o CD de instalação quebrado, vcs vão mandar outro ?",2018-06-27 00:00:00,2018-06-27 19:58:26,Negative,Danificado
+241a640324b85b3eb27f068cb1d32565,f584750a7d396178965d61cce2bf2c9a,3,,Não recebi nenhuma estampa da foto,2018-01-21 00:00:00,2018-01-24 00:01:27,Neutral,Falta
+54e56edc361c3825ba763be1e2b19f5b,9fc6faedaf0973bdddea7d2672e71923,4,Numeração incorreta,Pela segunda vez (já tentei comprar este mesmo produto anteriormente e tive que devolver e ficar com o crédito) o produto veio com a numeração errada (42-43). Desta vez vou negociar por aqui mesmo.,2018-07-26 00:00:00,2018-07-26 19:37:04,Positive,Errado
+ebb30518ffdeb84de071f5b4a71ef982,62443c2da9793d002ab03c769ccfcc2a,5,,O frete muito caro,2017-06-09 00:00:00,2017-06-09 21:06:57,Positive,Frete
+e164864361689fe2ef49e90512056de5,fbad56f6a1339fecaa323b209c423b1e,1,,"Veio apenas Uma capa dentro da embalagem , quando comprei e paguei por duas.",2017-10-10 00:00:00,2017-10-11 08:58:46,Negative,Quantidade
+9258910f1228247d88f294cab8507cba,b63a4baa025f1db7cd7f3bd5f4336c11,3,,"Bom produto, só achei muito longo o prazo de entrega (quase um mês).",2018-02-24 00:00:00,2018-02-27 09:34:41,Neutral,Entrega
+6519b35eee26a96203905284f2cea803,54bfdab89d1d282e8d79365aa32a86f2,3,ainda não posso avaliar ,ainda não posso avaliar ,2018-06-28 00:00:00,2018-06-28 20:59:21,Neutral,Aguardando
+a3846fd706f469e868ac03502eac301d,7692d9058f8ce2c30f96713424aa3b12,5,,"Primeira compra, graças a Deus deu tudo certo. ",2017-12-22 00:00:00,2017-12-25 02:15:20,Positive,Satisfeito
+f3e779430e67e1dbe4995cda9fa30c2e,e4664080e3689ac85ac132f91bc753db,1,,"Essa tesoura deve estar sendo fabricada até agora, pq a previsão de entrega era 15/3 (já era um prazo longo, comparado c/o de outro produto adquirido no mesmo dia). Hj, 19/3, nada.",2018-03-17 00:00:00,2018-03-19 03:01:50,Negative,Atraso
+b730167f24ef974dde3f476c1c7cb208,601e15e212cb33919e0444d6f0d776e0,5,,Recomendaria para todo mundo é muito bom o produto chega em dia tudo direitinho,2017-09-30 00:00:00,2017-10-02 21:32:52,Positive,Recomenda
